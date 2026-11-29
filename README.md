@@ -5,6 +5,8 @@ Concept note and map of the bush, version 0.1. DOI of this version: [10.5281/zen
 
 Author: Igor Kapustin (ORCID [0009-0008-5665-9281](https://orcid.org/0009-0008-5665-9281)). Written with Claude (Anthropic).
 
+> **Open guide · Открытый справочник:** [Can AI learn from its mistakes?](https://kapustin-i.github.io/can-ai-learn-from-its-mistakes.html) · [Учится ли ИИ на своих ошибках?](https://kapustin-i.github.io/uchitsya-li-ii-na-svoikh-oshibkakh.html) — short answers with sources, built on the chapters of this book.
+
 > **Open idea.** Anyone may use it — build their own books this way, adapt, translate and develop it — for any purpose. License: CC BY 4.0. Please cite: Igor Kapustin (2026). *The Bush Book: a consciously bilingual human–machine book*, v0.1. Written with Claude (Anthropic). Zenodo. https://doi.org/10.5281/zenodo.23042947
 
 ## The idea in short
