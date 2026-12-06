@@ -14,6 +14,8 @@ Written with Claude (Anthropic). Reviews and edits — ChatGPT (OpenAI) and Mist
 
 The Markdown texts and the PDFs are the same text. The PDFs are identical to the files on [Zenodo](https://doi.org/10.5281/zenodo.24855763). Paragraphs and sources of the English and Russian texts match one to one.
 
+The full English text is also on LinkedIn, as the first edition of the newsletter [The Bush Book](https://www.linkedin.com/newsletters/the-bush-book-7535222981820837888/): [An Ocean of AI Advice](https://www.linkedin.com/pulse/ocean-ai-advice-igor-kapustin-65e3f). Полный текст на английском — и в LinkedIn, первым выпуском рассылки The Bush Book.
+
 ## In short
 
 AI already gives billions of pieces of advice a year — about cars and health, studies, work and family. Every piece of advice carries an unspoken forecast: do this, and that will happen. Yet the outcome never comes back to the advice. Advice is judged at the moment of the answer — by likes — and today no one sees its error: not the person, not the AI itself, not the others who received the same advice.
