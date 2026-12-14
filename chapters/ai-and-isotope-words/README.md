@@ -14,6 +14,8 @@ Written with Claude (Anthropic). Helpers: ChatGPT (OpenAI), Mistral (Mistral AI)
 
 The Markdown texts and the PDFs are the same text. The PDFs are identical to the files on [Zenodo](https://doi.org/10.5281/zenodo.25202559). Paragraphs and sources of the English and Russian texts match one to one. The marker is d- (from “digital”) in the English text and ц- (from «цифровой») in the Russian one.
 
+The full English text is also on LinkedIn, as the second edition of the newsletter [The Bush Book](https://www.linkedin.com/newsletters/the-bush-book-7535222981820837888/): [AI and Isotope Words: When Language Runs Out of Words](https://www.linkedin.com/pulse/ai-isotope-words-when-language-runs-out-igor-kapustin-zxdde). Полный текст на английском — и в LinkedIn, вторым выпуском рассылки The Bush Book.
+
 ## In short
 
 AI has brought a wave of need to describe what human life has never known. We speak of the machine with all the words of our inner life — it thinks, wants, doubts, remembers — yet what happens inside it is of another kind, and our language has no words for it. Human words almost fit, and that is what makes them misleading: thought either slides into the human (“the machine has a conscience”) or stops short (“it has nothing of the kind”).
