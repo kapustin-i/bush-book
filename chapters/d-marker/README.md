@@ -16,17 +16,17 @@ The Markdown texts and the PDFs are the same text. The PDFs are identical to the
 
 ## In short
 
-A specification for the essay “AI and Isotope Words: When Language Runs Out of Words”. The essay explains why a marked layer of language is needed; this document collects the rules: which signs to use, where, what they mean and what they do not mean.
+A specification for the essay “AI and Isotope Words: When Language Runs Out of Words”. The essay explains why a marked layer of language is needed. This document collects the rules: which signs to use, where, what they mean and what they do not mean.
 
-There are two markers. The first belongs to the word: a letter with a hyphen in front of a human word when it speaks of the machine’s inner world — d-doubt (in Russian, ц-сомнение). The marker says “where”, not “whether”: it lets one reason about a phenomenon without asserting or denying it, while its status is stated in words — hypothesis, trace found, confirmed — with a date. The second marker belongs to the text: one line above a text that a person wrote together with a machine, the hybrid text passport. It says which system the text was written with and who the author is, and the author is the one who answers for the text. The one who answers is never marked.
+There are two markers. The first belongs to the word: a letter with a hyphen in front of a human word when it speaks of the machine’s inner world — d-doubt (in Russian, ц-сомнение). The marker says “where”, not “whether”: it lets one reason about a phenomenon without asserting or denying it. Its status is stated in words — hypothesis, trace found, confirmed — with a date. The second marker belongs to the text: one line above a text that a person wrote together with a machine, the hybrid text passport. It says which system the text was written with and who the author is, and the author is the one who answers for the text. The one who answers is never marked.
 
-The rules cover signs and keyboards, what gets marked, placement, status, the passport, the draft and the fair copy, the machine layer, law and a shared dictionary of marked words.
+The rules cover signs and keyboards, what gets marked, placement, status, the passport, drafts and fair copies, the machine layer, law and a shared dictionary of marked words.
 
 ## Коротко
 
 Спецификация к эссе «ИИ и слова-изотопы: когда языку не хватает слов». Эссе объясняет, зачем нужен меченый слой языка; здесь собраны правила: какие знаки ставить, куда, что они значат и чего не значат.
 
-Меток две. Первая — у слова: буква с дефисом перед человеческим словом, когда оно говорит о внутреннем мире машины, — ц-сомнение (в английском — d-doubt). Метка говорит «где», а не «есть ли»: с ней можно рассуждать о явлении, не утверждая и не отрицая его, а его статус называют словами — гипотеза, есть след, подтверждено — с датой. Вторая — у текста: одна строка над текстом, который человек написал вместе с машиной, — паспорт гибридного текста. Она говорит, с какой системой написан текст и кто автор, а автор и отвечает за текст. Того, кто отвечает, не помечают никогда.
+Меток две. Первая — у слова: буква с дефисом перед человеческим словом, когда оно говорит о внутреннем мире машины, — ц-сомнение (в английском — d-doubt). Метка говорит «где», а не «есть ли»: с ней можно рассуждать о явлении, не утверждая и не отрицая его. Его статус называют словами — гипотеза, есть след, подтверждено — с датой. Вторая — у текста: одна строка над текстом, который человек написал вместе с машиной, — паспорт гибридного текста. Она говорит, с какой системой написан текст и кто автор, а автор и отвечает за текст. Того, кто отвечает, не помечают никогда.
 
 Правила охватывают знаки и клавиатуру, что помечать, где ставить метку, статус, паспорт, черновик и чистовик, машинный слой, право и общий словарь меченых слов.
 

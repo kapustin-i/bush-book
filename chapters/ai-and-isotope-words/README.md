@@ -18,9 +18,9 @@ The full English text is also on LinkedIn, as the second edition of the newslett
 
 ## In short
 
-AI has brought a wave of need to describe what human life has never known. We speak of the machine with all the words of our inner life — it thinks, wants, doubts, remembers — yet what happens inside it is of another kind, and our language has no words for it. Human words almost fit, and that is what makes them misleading: thought either slides into the human (“the machine has a conscience”) or stops short (“it has nothing of the kind”).
+AI has brought a wave of need to describe what human life has never known. We speak of the machine with all the words of our inner life — it thinks, wants, doubts, remembers. Yet what happens inside it is of another kind, and our language has no words for it. Human words almost fit, and that is what makes them misleading. Thought either slides into the human (“the machine has a conscience”) or stops short (“it has nothing of the kind”).
 
-The essay proposes a second layer of language over the human one: a marker that shows which world a key word belongs to — the human and biological one, or the digital one. The working example is the letter d, for “digital”: a d-doubt is a doubt “of another kind”. Like the diagnosis “fever of unknown origin”, the marker does not claim that a phenomenon exists; it lets us reason about it without confusing the two worlds. The image comes from isotopes: a marked word keeps its place in language, while what stands behind it is different. The rules are set out in the companion specification “The d-Marker and the Hybrid Text Passport”.
+The essay proposes a second layer of language over the human one — a marker. It shows which world a key word belongs to: the human and biological one, or the digital one. The working example is the letter d, for “digital”: a d-doubt is a doubt “of another kind”. Like the diagnosis “fever of unknown origin”, the marker does not claim that a phenomenon exists; it lets us reason about it without confusing the two worlds. The image comes from isotopes: a marked word keeps its place in language, while what stands behind it is different. The rules are set out in the companion specification “The d-Marker and the Hybrid Text Passport”.
 
 ## Коротко
 
