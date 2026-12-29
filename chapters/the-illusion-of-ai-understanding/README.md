@@ -14,6 +14,8 @@ Written with Claude (Anthropic). Helpers: ChatGPT (OpenAI) and Mistral (Mistral 
 
 The Markdown texts and the PDFs are the same text. The PDFs are identical to the files on [Zenodo](https://doi.org/10.5281/zenodo.25753854). Paragraphs and sources of the English and Russian texts match one to one. The markers are d- (“digital”) and h- (“human”) in the English text, ц- («цифровой») and ч- («человеческий») in the Russian one.
 
+The full English text is also on LinkedIn, as the third edition of the newsletter [The Bush Book](https://www.linkedin.com/newsletters/the-bush-book-7535222981820837888/): [The Illusion of AI Understanding](https://www.linkedin.com/pulse/illusion-ai-understanding-igor-kapustin-2tkjf). Полный текст на английском — и в LinkedIn, третьим выпуском рассылки The Bush Book.
+
 ## In short
 
 “Of course I remember what we agreed on,” says the AI. You nod, and you no longer write the agreement down yourself. But what exactly does the machine remember, and for how long? The word “remember” came from humans. It is familiar, so it does not occur to us to ask.
