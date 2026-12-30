@@ -1,3 +1,9 @@
+<!-- index -->
+
+[The Bush Book](../../README.md) · [all chapters ↓](#chapters) · [Русский](agi-eto-agi.ru.md)
+
+<!-- /index -->
+
 # Is AGI Really General?
 
 *A machine that passes every exam will be called general intelligence. But that is not how it will learn to foresee where its advice leads: there is no textbook for that yet. Such a textbook can be compiled only from people’s accounts of how things turned out — and they must be collected now: lost time cannot be bought*
@@ -135,3 +141,41 @@ It will pass the exams on its own. Residency — the practice of forecasting und
 19. [Mather M., Shafir E., Johnson M. K. Misremembrance of options past: Source monitoring and choice (Psychological Science, 2000, vol. 11, no. 2)](https://doi.org/10.1111/1467-9280.00228)
 
 The scene with the letter to the brother, the idea of having the machine write down its expectation before the outcome, and the warning about the “success” checkbox grew out of a version of the essay that ChatGPT wrote at the author’s request. The warnings about memory and about outcomes going out of date come from Gemini’s review. The diagram is based on the author’s drawing. The replies of ChatGPT, Mistral and Gemini are unpublished. Sources were checked on 20–22 November 2026. Translated from the Russian original with Claude on 23 November 2026.
+
+<!-- index -->
+
+---
+
+<a name="chapters"></a>
+
+## All chapters of The Bush Book
+
+The book grows like a bush and has no main trunk: from any chapter you can go straight to any other.
+
+- **[The AI Daisy: Loves Me? Loves Me Not?](../the-ai-daisy/the-ai-daisy.md)**  
+  Three generations of AI, or why the machine cannot be built without the experience of those who use it. The root essay of the book.
+- **[The Snake’s Tongue](../01-snakes-tongue/the-snakes-tongue.md)**  
+  Two kinds of speech write under the same words, and one person signs and answers.
+- **[The Second Generation of AI](../second-generation-of-ai/the-second-generation-of-ai.md)**  
+  What matters is not the power or speed of new AI, but “First, do no harm”.
+- **[How Will We Know Second-Generation AI?](../how-will-we-know-second-generation-ai/how-will-we-know-second-generation-ai.md)**  
+  AI’s green tomatoes, or why the second generation of AI will grow not from new hardware but from people’s live work with it.
+- **[Billions in the Shadow, or Time Is Money?](../billions-in-the-shadow/billions-in-the-shadow.md)**  
+  Billions of AI users already take part in making it, but neither they nor the AI makers count it as a contribution yet.
+  - Specification: **[The AI Users’ Society and the Lesson Bank](../ai-users-society/ai-users-society-and-lesson-bank.md)**
+- **Is AGI Really General?** ← you are here  
+  AGI is measured by exams, but advice is tested by what happens afterwards.
+  - Specification: **[The Law of Returned Outcomes](../law-of-returned-outcomes/law-of-returned-outcomes.md)**
+- **[An Ocean of AI Advice](../an-ocean-of-ai-advice/an-ocean-of-ai-advice.md)**  
+  Advice is a forecast. How to shape it so that it does no harm.
+  - Specification: **[Navigator Mode](../navigator-mode/navigator-mode.md)**
+- **[AI and Isotope Words: When Language Runs Out of Words](../ai-and-isotope-words/ai-and-isotope-words.md)**  
+  How not to confuse the machine’s inner world with the human one, and how to study what lies on the border between the two worlds.
+  - Specification: **[The d-Marker and the Hybrid Text Passport](../d-marker/d-marker.md)**
+- **[The Illusion of AI Understanding](../the-illusion-of-ai-understanding/the-illusion-of-ai-understanding.md)**  
+  How AI and humans can make out the meaning of a word in the fog of their interaction.
+  - Specification: **[The Entangled Word: A Map for Researchers](../the-entangled-word/the-entangled-word.md)**
+
+<sub>This index is not part of the text of the chapter.</sub>
+
+<!-- /index -->

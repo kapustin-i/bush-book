@@ -1,3 +1,9 @@
+<!-- index -->
+
+[Книга-куст](../../README.md) · [все главы ↓](#chapters) · [English](the-illusion-of-ai-understanding.md)
+
+<!-- /index -->
+
 # Иллюзия понимания ИИ
 
 *Как ИИ и человеку разглядеть смысл слова в тумане взаимодействия*
@@ -147,3 +153,41 @@
 29. Inie N., Druga S., Zukerman P., Bender E. M. From “AI” to Probabilistic Automation: How Does Anthropomorphization of Technical Systems Descriptions Influence Trust? FAccT ’24: 2322–2347. [doi.org/10.1145/3630106.3659040](https://doi.org/10.1145/3630106.3659040)
 30. Porwol P., Peters T. M., Scharlau I. Do anthropomorphic descriptions of AI influence trust, distrust, and reliance? Two pre-registered framing experiments. Computers in Human Behavior Reports, 2026, 24: 101351. Прочитана аннотация. [doi.org/10.1016/j.chbr.2026.101351](https://doi.org/10.1016/j.chbr.2026.101351)
 31. Капустин И. Запутанное слово: карта для исследователей. Спецификация к этому эссе, версия 1.0. Zenodo, 2026. [doi.org/10.5281/zenodo.25754110](https://doi.org/10.5281/zenodo.25754110)
+
+<!-- index -->
+
+---
+
+<a name="chapters"></a>
+
+## Все главы «Книги-куста»
+
+Книга растёт кустом, и главного ствола у неё нет: из любой главы можно перейти в любую другую.
+
+- **[Ромашка ИИ: любит? не любит?](../the-ai-daisy/romashka-ii.ru.md)**  
+  Три поколения ИИ, или почему машину не построить без опыта тех, кто ею пользуется. Корневое эссе книги.
+- **[Язык змеи](../01-snakes-tongue/yazyk-zmei.ru.md)**  
+  Пишут две речи, отвечает один человек.
+- **[Второе поколение ИИ](../second-generation-of-ai/vtoroe-pokolenie-ii.ru.md)**  
+  Важна не мощь и не скорость новых ИИ, а «Не навреди».
+- **[Как узнать второе поколение ИИ?](../how-will-we-know-second-generation-ai/kak-uznat-vtoroe-pokolenie-ii.ru.md)**  
+  «Зелёные помидоры ИИ», или почему второе поколение ИИ вырастет не из нового «железа», а из живой работы людей с ним.
+- **[Миллиарды в тени, или Время — деньги?](../billions-in-the-shadow/milliardy-v-teni.ru.md)**  
+  Миллиарды пользователей ИИ уже участвуют в его производстве, но вкладом это пока не считают ни они сами, ни производители ИИ.
+  - Спецификация: **[Общество пользователей ИИ и банк уроков](../ai-users-society/obshchestvo-polzovateley-ii.ru.md)**
+- **[AGI — это AGI?](../is-agi-really-general/agi-eto-agi.ru.md)**  
+  AGI меряют экзаменами, а совет проверяется тем, что было потом.
+  - Спецификация: **[Закон возврата исходов](../law-of-returned-outcomes/zakon-vozvrata-iskhodov.ru.md)**
+- **[Океан советов ИИ](../an-ocean-of-ai-advice/okean-sovetov-ii.ru.md)**  
+  Совет — это прогноз. Каким он должен быть, чтобы не навредить.
+  - Спецификация: **[Режим штурмана](../navigator-mode/rezhim-shturmana.ru.md)**
+- **[ИИ и слова-изотопы: когда языку не хватает слов](../ai-and-isotope-words/ii-i-slova-izotopy.ru.md)**  
+  Как не путать внутренний мир машины с человеческим и изучать то, что лежит на границе двух миров.
+  - Спецификация: **[Ц-метка и паспорт гибридного текста](../d-marker/ts-metka.ru.md)**
+- **Иллюзия понимания ИИ** ← вы здесь  
+  Как ИИ и человеку разглядеть смысл слова в тумане взаимодействия.
+  - Спецификация: **[Запутанное слово: карта для исследователей](../the-entangled-word/zaputannoe-slovo.ru.md)**
+
+<sub>Этот указатель не входит в текст главы.</sub>
+
+<!-- /index -->

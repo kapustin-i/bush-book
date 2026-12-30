@@ -1,3 +1,9 @@
+<!-- index -->
+
+[The Bush Book](../../README.md) · [all chapters ↓](#chapters) · [Русский](ts-metka.ru.md)
+
+<!-- /index -->
+
 # The d-Marker and the Hybrid Text Passport
 
 *A specification to the essay “AI and Isotope Words: When Language Runs Out of Words”: which signs to use, where, what they mean and what they do not mean*
@@ -238,3 +244,41 @@ Links checked on 14 December 2026.
 23. ICMJE. Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals — section on the use of AI by authors. [icmje.org — AI use by authors](https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html)
 24. Kapustin I. A Registry of Proto-Concepts with Referent Quarantine. Version 0.1. Zenodo, 2026. [doi.org/10.5281/zenodo.22084328](https://doi.org/10.5281/zenodo.22084328)
 25. Greimas A. J. Sémantique structurale. Paris, 1966 — as presented in the entry “Isotopie, linguistique” of Encyclopædia Universalis (in French). [universalis.fr/encyclopedie/isotopie-linguistique](https://www.universalis.fr/encyclopedie/isotopie-linguistique/)
+
+<!-- index -->
+
+---
+
+<a name="chapters"></a>
+
+## All chapters of The Bush Book
+
+The book grows like a bush and has no main trunk: from any chapter you can go straight to any other.
+
+- **[The AI Daisy: Loves Me? Loves Me Not?](../the-ai-daisy/the-ai-daisy.md)**  
+  Three generations of AI, or why the machine cannot be built without the experience of those who use it. The root essay of the book.
+- **[The Snake’s Tongue](../01-snakes-tongue/the-snakes-tongue.md)**  
+  Two kinds of speech write under the same words, and one person signs and answers.
+- **[The Second Generation of AI](../second-generation-of-ai/the-second-generation-of-ai.md)**  
+  What matters is not the power or speed of new AI, but “First, do no harm”.
+- **[How Will We Know Second-Generation AI?](../how-will-we-know-second-generation-ai/how-will-we-know-second-generation-ai.md)**  
+  AI’s green tomatoes, or why the second generation of AI will grow not from new hardware but from people’s live work with it.
+- **[Billions in the Shadow, or Time Is Money?](../billions-in-the-shadow/billions-in-the-shadow.md)**  
+  Billions of AI users already take part in making it, but neither they nor the AI makers count it as a contribution yet.
+  - Specification: **[The AI Users’ Society and the Lesson Bank](../ai-users-society/ai-users-society-and-lesson-bank.md)**
+- **[Is AGI Really General?](../is-agi-really-general/is-agi-really-general.md)**  
+  AGI is measured by exams, but advice is tested by what happens afterwards.
+  - Specification: **[The Law of Returned Outcomes](../law-of-returned-outcomes/law-of-returned-outcomes.md)**
+- **[An Ocean of AI Advice](../an-ocean-of-ai-advice/an-ocean-of-ai-advice.md)**  
+  Advice is a forecast. How to shape it so that it does no harm.
+  - Specification: **[Navigator Mode](../navigator-mode/navigator-mode.md)**
+- **[AI and Isotope Words: When Language Runs Out of Words](../ai-and-isotope-words/ai-and-isotope-words.md)**  
+  How not to confuse the machine’s inner world with the human one, and how to study what lies on the border between the two worlds.
+  - Specification: **The d-Marker and the Hybrid Text Passport** ← you are here
+- **[The Illusion of AI Understanding](../the-illusion-of-ai-understanding/the-illusion-of-ai-understanding.md)**  
+  How AI and humans can make out the meaning of a word in the fog of their interaction.
+  - Specification: **[The Entangled Word: A Map for Researchers](../the-entangled-word/the-entangled-word.md)**
+
+<sub>This index is not part of the text of the chapter.</sub>
+
+<!-- /index -->

@@ -1,0 +1,200 @@
+{
+  "book": {
+    "title": {
+      "en": "The Bush Book",
+      "ru": "Книга-куст"
+    },
+    "doi": "10.5281/zenodo.23042946",
+    "author": "Igor Kapustin",
+    "orcid": "0009-0008-5665-9281",
+    "license": "CC BY 4.0"
+  },
+  "chapters": [
+    {
+      "doi": "10.5281/zenodo.23855990",
+      "folder": "the-ai-daisy",
+      "en": {
+        "title": "The AI Daisy: Loves Me? Loves Me Not?",
+        "line": "Three generations of AI, or why the machine cannot be built without the experience of those who use it. The root essay of the book.",
+        "text": "the-ai-daisy.md"
+      },
+      "ru": {
+        "title": "Ромашка ИИ: любит? не любит?",
+        "line": "Три поколения ИИ, или почему машину не построить без опыта тех, кто ею пользуется. Корневое эссе книги.",
+        "text": "romashka-ii.ru.md"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.23164404",
+      "folder": "01-snakes-tongue",
+      "en": {
+        "title": "The Snake’s Tongue",
+        "line": "Two kinds of speech write under the same words, and one person signs and answers.",
+        "text": "the-snakes-tongue.md"
+      },
+      "ru": {
+        "title": "Язык змеи",
+        "line": "Пишут две речи, отвечает один человек.",
+        "text": "yazyk-zmei.ru.md"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.23257293",
+      "folder": "second-generation-of-ai",
+      "en": {
+        "title": "The Second Generation of AI",
+        "line": "What matters is not the power or speed of new AI, but “First, do no harm”.",
+        "text": "the-second-generation-of-ai.md"
+      },
+      "ru": {
+        "title": "Второе поколение ИИ",
+        "line": "Важна не мощь и не скорость новых ИИ, а «Не навреди».",
+        "text": "vtoroe-pokolenie-ii.ru.md"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.23440070",
+      "folder": "how-will-we-know-second-generation-ai",
+      "en": {
+        "title": "How Will We Know Second-Generation AI?",
+        "line": "AI’s green tomatoes, or why the second generation of AI will grow not from new hardware but from people’s live work with it.",
+        "text": "how-will-we-know-second-generation-ai.md"
+      },
+      "ru": {
+        "title": "Как узнать второе поколение ИИ?",
+        "line": "«Зелёные помидоры ИИ», или почему второе поколение ИИ вырастет не из нового «железа», а из живой работы людей с ним.",
+        "text": "kak-uznat-vtoroe-pokolenie-ii.ru.md"
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.24155817",
+      "folder": "billions-in-the-shadow",
+      "en": {
+        "title": "Billions in the Shadow, or Time Is Money?",
+        "line": "Billions of AI users already take part in making it, but neither they nor the AI makers count it as a contribution yet.",
+        "text": "billions-in-the-shadow.md"
+      },
+      "ru": {
+        "title": "Миллиарды в тени, или Время — деньги?",
+        "line": "Миллиарды пользователей ИИ уже участвуют в его производстве, но вкладом это пока не считают ни они сами, ни производители ИИ.",
+        "text": "milliardy-v-teni.ru.md"
+      },
+      "specification": {
+        "doi": "10.5281/zenodo.24159874",
+        "folder": "ai-users-society",
+        "en": {
+          "title": "The AI Users’ Society and the Lesson Bank",
+          "text": "ai-users-society-and-lesson-bank.md"
+        },
+        "ru": {
+          "title": "Общество пользователей ИИ и банк уроков",
+          "text": "obshchestvo-polzovateley-ii.ru.md"
+        }
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.24502733",
+      "folder": "is-agi-really-general",
+      "en": {
+        "title": "Is AGI Really General?",
+        "line": "AGI is measured by exams, but advice is tested by what happens afterwards.",
+        "text": "is-agi-really-general.md"
+      },
+      "ru": {
+        "title": "AGI — это AGI?",
+        "line": "AGI меряют экзаменами, а совет проверяется тем, что было потом.",
+        "text": "agi-eto-agi.ru.md"
+      },
+      "specification": {
+        "doi": "10.5281/zenodo.24503618",
+        "folder": "law-of-returned-outcomes",
+        "en": {
+          "title": "The Law of Returned Outcomes",
+          "text": "law-of-returned-outcomes.md"
+        },
+        "ru": {
+          "title": "Закон возврата исходов",
+          "text": "zakon-vozvrata-iskhodov.ru.md"
+        }
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.24855763",
+      "folder": "an-ocean-of-ai-advice",
+      "en": {
+        "title": "An Ocean of AI Advice",
+        "line": "Advice is a forecast. How to shape it so that it does no harm.",
+        "text": "an-ocean-of-ai-advice.md"
+      },
+      "ru": {
+        "title": "Океан советов ИИ",
+        "line": "Совет — это прогноз. Каким он должен быть, чтобы не навредить.",
+        "text": "okean-sovetov-ii.ru.md"
+      },
+      "specification": {
+        "doi": "10.5281/zenodo.24857640",
+        "folder": "navigator-mode",
+        "en": {
+          "title": "Navigator Mode",
+          "text": "navigator-mode.md"
+        },
+        "ru": {
+          "title": "Режим штурмана",
+          "text": "rezhim-shturmana.ru.md"
+        }
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.25202559",
+      "folder": "ai-and-isotope-words",
+      "en": {
+        "title": "AI and Isotope Words: When Language Runs Out of Words",
+        "line": "How not to confuse the machine’s inner world with the human one, and how to study what lies on the border between the two worlds.",
+        "text": "ai-and-isotope-words.md"
+      },
+      "ru": {
+        "title": "ИИ и слова-изотопы: когда языку не хватает слов",
+        "line": "Как не путать внутренний мир машины с человеческим и изучать то, что лежит на границе двух миров.",
+        "text": "ii-i-slova-izotopy.ru.md"
+      },
+      "specification": {
+        "doi": "10.5281/zenodo.25203676",
+        "folder": "d-marker",
+        "en": {
+          "title": "The d-Marker and the Hybrid Text Passport",
+          "text": "d-marker.md"
+        },
+        "ru": {
+          "title": "Ц-метка и паспорт гибридного текста",
+          "text": "ts-metka.ru.md"
+        }
+      }
+    },
+    {
+      "doi": "10.5281/zenodo.25753854",
+      "folder": "the-illusion-of-ai-understanding",
+      "en": {
+        "title": "The Illusion of AI Understanding",
+        "line": "How AI and humans can make out the meaning of a word in the fog of their interaction.",
+        "text": "the-illusion-of-ai-understanding.md"
+      },
+      "ru": {
+        "title": "Иллюзия понимания ИИ",
+        "line": "Как ИИ и человеку разглядеть смысл слова в тумане взаимодействия.",
+        "text": "illyuziya-ponimaniya-ii.ru.md"
+      },
+      "specification": {
+        "doi": "10.5281/zenodo.25754110",
+        "folder": "the-entangled-word",
+        "en": {
+          "title": "The Entangled Word: A Map for Researchers",
+          "text": "the-entangled-word.md"
+        },
+        "ru": {
+          "title": "Запутанное слово: карта для исследователей",
+          "text": "zaputannoe-slovo.ru.md"
+        }
+      }
+    }
+  ]
+}

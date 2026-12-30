@@ -1,3 +1,9 @@
+<!-- index -->
+
+[The Bush Book](../../README.md) · [all chapters ↓](#chapters) · [Русский](obshchestvo-polzovateley-ii.ru.md)
+
+<!-- /index -->
+
 # The AI Users’ Society and the Lesson Bank
 
 *Base specification v1.1 — companion to the essay “Billions in the Shadow, or Time Is Money?”*
@@ -251,3 +257,41 @@ Sources were checked on November 7–11, 2026. None of them is a norm of this sp
 17. GAO. NASA: Better Mechanisms Needed for Sharing Lessons Learned. GAO-02-195, 2002; NASA Office of Inspector General. Review of NASA’s Lessons Learned Information System. IG-12-012, 2012.
 18. Rolls-Royce. Rolls-Royce celebrates 50th anniversary of Power-by-the-Hour. October 30, 2012 — since 1962, engine service for a fixed cost per flying hour; under the CorporateCare program (from 2002), in-flight engine health monitoring through onboard sensors.
 19. Zendesk. Zendesk First in CX Industry to offer Outcome-Based Pricing for AI Agents. August 28, 2024 — payment only for requests the AI agent resolves on its own; Intercom. Fin AI Agent outcomes (help article) — $0.99 per outcome; a “resolution” is also counted when the customer leaves the conversation without asking for more help.
+
+<!-- index -->
+
+---
+
+<a name="chapters"></a>
+
+## All chapters of The Bush Book
+
+The book grows like a bush and has no main trunk: from any chapter you can go straight to any other.
+
+- **[The AI Daisy: Loves Me? Loves Me Not?](../the-ai-daisy/the-ai-daisy.md)**  
+  Three generations of AI, or why the machine cannot be built without the experience of those who use it. The root essay of the book.
+- **[The Snake’s Tongue](../01-snakes-tongue/the-snakes-tongue.md)**  
+  Two kinds of speech write under the same words, and one person signs and answers.
+- **[The Second Generation of AI](../second-generation-of-ai/the-second-generation-of-ai.md)**  
+  What matters is not the power or speed of new AI, but “First, do no harm”.
+- **[How Will We Know Second-Generation AI?](../how-will-we-know-second-generation-ai/how-will-we-know-second-generation-ai.md)**  
+  AI’s green tomatoes, or why the second generation of AI will grow not from new hardware but from people’s live work with it.
+- **[Billions in the Shadow, or Time Is Money?](../billions-in-the-shadow/billions-in-the-shadow.md)**  
+  Billions of AI users already take part in making it, but neither they nor the AI makers count it as a contribution yet.
+  - Specification: **The AI Users’ Society and the Lesson Bank** ← you are here
+- **[Is AGI Really General?](../is-agi-really-general/is-agi-really-general.md)**  
+  AGI is measured by exams, but advice is tested by what happens afterwards.
+  - Specification: **[The Law of Returned Outcomes](../law-of-returned-outcomes/law-of-returned-outcomes.md)**
+- **[An Ocean of AI Advice](../an-ocean-of-ai-advice/an-ocean-of-ai-advice.md)**  
+  Advice is a forecast. How to shape it so that it does no harm.
+  - Specification: **[Navigator Mode](../navigator-mode/navigator-mode.md)**
+- **[AI and Isotope Words: When Language Runs Out of Words](../ai-and-isotope-words/ai-and-isotope-words.md)**  
+  How not to confuse the machine’s inner world with the human one, and how to study what lies on the border between the two worlds.
+  - Specification: **[The d-Marker and the Hybrid Text Passport](../d-marker/d-marker.md)**
+- **[The Illusion of AI Understanding](../the-illusion-of-ai-understanding/the-illusion-of-ai-understanding.md)**  
+  How AI and humans can make out the meaning of a word in the fog of their interaction.
+  - Specification: **[The Entangled Word: A Map for Researchers](../the-entangled-word/the-entangled-word.md)**
+
+<sub>This index is not part of the text of the chapter.</sub>
+
+<!-- /index -->
