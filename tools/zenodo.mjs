@@ -154,11 +154,11 @@ function secret(question) {
     const on = (t) => {
       for (const c of t) {
         if (c === '\u0003') {
-          const n = press(); if (n === 1) process.stdout.write(`\n${COPY}\n> `); if (n < 3) continue;
+          const n = press(); if (n === 1) process.stdout.write(`\n${COPY}\n> ${"•".repeat(s.length)}`); if (n < 3) continue;
           i.setRawMode?.(false); i.pause(); i.off('data', on); process.stdout.write('\n'); stop(new Error('вы закрыли программу')); return;
         }
-        if (c === '\r' || c === '\n') { if (!s) continue; i.setRawMode?.(false); i.pause(); i.off('data', on); process.stdout.write(`\nКлюч получен, знаков: ${s.length}.\n`); PRESSES = []; done(s.replace(/\[20[01]~/g, '')); return; }
-        if (c === '\u007f') s = s.slice(0, -1); else if (c > ' ' && c < '\u007f') s += c;
+        if (c === '\r' || c === '\n') { if (!s) continue; i.setRawMode?.(false); i.pause(); i.off('data', on); process.stdout.write(`\nКлюч получен, знаков: ${s.length}.\n`); PRESSES = []; done(s.replace(/\[20[01]~/g, '').replace(/^([A-Za-z0-9]{60})\1+$/, '$1')); return; }
+        if (c === '\u007f') { if (s) { s = s.slice(0, -1); process.stdout.write('\b \b'); } } else if (c > ' ' && c < '\u007f') { s += c; process.stdout.write('•'); }
       }
     };
     i.on('data', on);
@@ -182,7 +182,7 @@ async function ask(question) { // ждёт слова «да»; случайны
 
 async function key() { // спрашивает, пока не получит ключ, который Zenodo принимает
   for (;;) {
-    TOKEN = await secret('\nВставьте ключ Zenodo и нажмите Enter. На экране он не появится.\n> ');
+    TOKEN = await secret('\nВставьте ключ Zenodo: Ctrl+V. Вместо ключа появятся точки. Потом нажмите Enter.\n> ');
     if (!process.env.ZENODO_TOKEN && !/^[A-Za-z0-9_-]{40,}$/.test(TOKEN)) { console.log('Это не ключ: в ключе 60 букв и цифр подряд. Скопируйте его на странице Zenodo и вставьте снова.'); continue; }
     console.log('Проверяю ключ…');
     const a = await call('GET', '/user/records?size=1'); if (a.ok) return;
@@ -199,7 +199,7 @@ async function main() {
   const works = data.chapters.flatMap((c) => [c, ...(c.specification ? [c.specification] : [])]);
   if (!works.every((w) => /^10\.5281\/zenodo\.\d+$/.test(w.doi))) throw new Error('в chapters.json неверный номер DOI');
   const all = [...works.map((w) => ({ id: w.doi.split('.').pop(), name: w.ru.title, kind: 'work' })), { id: BOOK.id, name: BOOK.ru.title, kind: 'book' }];
-  console.log(`Программа, версия 4. Работ в книге: ${works.length}. Смотрю, где стоит список всех глав.\n`);
+  console.log(`Программа, версия 5. Работ в книге: ${works.length}. Смотрю, где стоит список всех глав.\n`);
   const todo = [];
   for (const w of all) {
     const fresh = blocks(data, w.kind);
