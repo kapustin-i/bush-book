@@ -286,6 +286,7 @@ async function release(fresh) { // возвращает «да», «нет» и�
   }
   return a;
 }
+const BYE = `Ключ больше не нужен, удалите его: ${SITE}/account/settings/applications/`;
 function halt() { if (STOP) throw new Error('вы остановили программу; та же строка продолжит с этого места'); }
 const BLANK = 'Черновик «Книги-куста»';
 async function reserve(n) { // номера DOI впрок: пустые черновики, которые никому не видны
@@ -394,11 +395,11 @@ async function main() {
       if (a === 'нет') { console.log('\nХорошо, работы остались закрытыми черновиками. Вернуться к ним: та же строка.'); return; }
       released = a === 'да'; console.log(''); continue;
     }
-    if (todo.length) { await update(todo, released); return; }
-    if (released) { console.log('ГОТОВО: новая работа вышла, всё связано.\nКлюч больше не нужен: удалите его в Zenodo, Settings → Applications.'); return; }
+    if (todo.length) { if (!(await update(todo, released)) || released) return; console.log(''); continue; }
+    if (released) { console.log('ГОТОВО: новая работа вышла, всё связано.\n' + BYE); return; }
     console.log('Всё на месте, менять нечего.');
     const n = await choose('\nВзять номера DOI для новой работы?', { 0: 'не надо', 1: 'одно эссе', 2: 'эссе и спецификация' });
-    if (n === '0') { console.log(TOKEN ? 'Ключ больше не нужен: удалите его в Zenodo, Settings → Applications.' : 'Хорошо.'); return; }
+    if (n === '0') { console.log(TOKEN ? BYE : 'Хорошо.'); return; }
     await reserve(Number(n));
     const a = await choose('Claude поставит номера в тексты и PDF. Когда он скажет, что всё лежит на GitHub, вернитесь сюда.\nЕсли это окно закроется, не беда: та же строка продолжит с этого места, понадобится только новый ключ.', { дальше: 'выпускать', стоп: 'закончить' });
     if (a === 'стоп') { console.log('Номера сохранены в ваших черновиках на Zenodo. Сами черновики не удаляйте.'); return; }
@@ -421,8 +422,9 @@ async function update(todo, sure) { // списки глав и связи в з
     }
   }
   console.log(`\n${enough ? 'ОСТАНОВЛЕНО' : bad.length ? 'НЕ ВСЁ' : 'ГОТОВО'}: обновлено ${done} из ${todo.length}.${bad.length ? ' Не вышло: ' + bad.join('; ') + '.' : ''}`);
-  console.log(done === todo.length ? 'Ключ больше не нужен: удалите его в Zenodo, Settings → Applications.' : 'Ключ пока не удаляйте, он ещё понадобится. Та же строка доделает остальное.');
+  if (done < todo.length) console.log('Ключ пока не удаляйте, он ещё понадобится. Та же строка доделает остальное.'); else if (sure) console.log(BYE);
   if (bad.length) process.exitCode = 1;
+  return done === todo.length;
 }
 let STOP = false; let WAITING = false; let FINISHED = false; let HINT = '';
 process.on('SIGINT', () => {
