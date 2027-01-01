@@ -153,9 +153,19 @@ function secret(question) {
     i.on('data', on);
   });
 }
-async function ask(question) {
-  if (process.env.YES) { console.log(question); return; }
-  const rl = createInterface({ input: process.stdin, output: process.stdout }); await rl.question(question); rl.close();
+async function ask(question) { // ждёт слова «да»; случайный Enter не считается
+  if (process.env.YES) { console.log(question); return true; }
+  console.log(question);
+  WAITING = true;
+  const rl = createInterface({ input: process.stdin, output: process.stdout, terminal: false });
+  process.stdout.write('Напишите «да» или «нет» и нажмите Enter: ');
+  for await (const line of rl) {
+    const t = line.trim().toLowerCase();
+    if (['да', 'lf', 'yes', 'y', 'д'].includes(t)) { WAITING = false; rl.close(); process.stdin.pause(); return true; }
+    if (['нет', 'ytn', 'no', 'n', 'н'].includes(t)) { WAITING = false; rl.close(); process.stdin.pause(); return false; }
+    process.stdout.write('Напишите «да» или «нет» и нажмите Enter: ');
+  }
+  return false;
 }
 
 // ---------- работа ----------
@@ -178,18 +188,32 @@ async function main() {
   console.log(`\nНужно поставить: ${todo.length}.`);
   if (ONLY_LOOK) return;
   TOKEN = await secret('\nВставьте ключ Zenodo и нажмите Enter. На экране он не появится.\n> ');
+  console.log('Проверяю ключ…');
   const t = await call('GET', '/user/records?size=1');
   if (!t.ok) throw new Error('ключ не подошёл. Проверьте, что скопировали его целиком и отметили deposit:write и deposit:actions');
-  const bad = []; let done = 0;
+  console.log('Ключ подошёл. На каждую запись уходит около десяти секунд.\n');
+  const bad = []; let done = 0; let enough = false;
   for (const [n, w] of todo.entries()) {
+    if (STOP) { enough = true; break; }
+    console.log(`  …     ${w.name}`);
     try { await put(w, w.fresh); done++; console.log(`  PASS  ${w.name}`); } catch (e) { bad.push(w.name); console.log(`  FAIL  ${w.name}: ${e.message}`); }
+    if (STOP) { enough = true; break; }
     if (n === 0 && todo.length > 1) {
       if (bad.length) { console.log('\nПервая запись не получилась, остальные я не трогал. Пришлите этот экран Claude.'); break; }
-      await ask(`\nПервая запись готова, посмотрите её: https://zenodo.org/records/${w.id}\nЕсли всё хорошо, нажмите Enter, и я сделаю остальные. Остановить: Ctrl+C.\n`);
+      if (!(await ask(`\nПервая запись готова, посмотрите её: https://zenodo.org/records/${w.id}\nДелать остальные?`))) { enough = true; break; }
+      console.log('');
     }
   }
-  console.log(`\n${bad.length ? 'НЕ ВСЁ' : 'ГОТОВО'}: поставлено ${done} из ${todo.length}.${bad.length ? ' Не вышло: ' + bad.join('; ') + '.' : ''}`);
+  console.log(`\n${enough ? 'ОСТАНОВЛЕНО' : bad.length ? 'НЕ ВСЁ' : 'ГОТОВО'}: поставлено ${done} из ${todo.length}.${bad.length ? ' Не вышло: ' + bad.join('; ') + '.' : ''}`);
   console.log('Ключ больше не нужен: удалите его в Zenodo, Settings → Applications.');
   if (bad.length) process.exitCode = 1;
 }
-main().catch((e) => { console.log('\nОСТАНОВКА: ' + e.message + '.'); process.exitCode = 1; });
+// Ctrl+C здесь не копирует, а останавливает: первый раз программа доделывает текущую запись, второй раз закрывается сразу
+let STOP = false; let WAITING = false; let FINISHED = false;
+process.on('SIGINT', () => {
+  if (STOP || WAITING) { FINISHED = true; console.log('\nЗакрыто по Ctrl+C.'); process.exit(1); }
+  STOP = true; console.log('\nНажато Ctrl+C. Доделаю текущую запись и остановлюсь. Закрыть сразу: ещё раз Ctrl+C.');
+});
+process.on('exit', (code) => { if (!FINISHED) console.log(`\nПрограмма закрылась раньше времени (код ${code}). Пришлите этот экран Claude, только без ключа.`); });
+const alive = setInterval(() => {}, 1000); // пока работа не закончена, программа сама не закрывается
+main().catch((e) => { console.log('\nОСТАНОВКА: ' + e.message + '.'); process.exitCode = 1; }).finally(() => { FINISHED = true; clearInterval(alive); });
