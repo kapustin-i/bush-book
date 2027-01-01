@@ -1,6 +1,18 @@
 <!-- index -->
 
-[Книга-куст](../../README.md) · [все главы ↓](#chapters) · [English](an-ocean-of-ai-advice.md)
+<table><tr><td>
+<b>Все главы «Книги-куста»</b> · <a href="../../README.md">о книге</a> · <a href="an-ocean-of-ai-advice.md">English</a><br>
+<a href="../the-ai-daisy/romashka-ii.ru.md">Ромашка ИИ: любит? не любит?</a><br>
+<a href="../01-snakes-tongue/yazyk-zmei.ru.md">Язык змеи</a><br>
+<a href="../second-generation-of-ai/vtoroe-pokolenie-ii.ru.md">Второе поколение ИИ</a><br>
+<a href="../how-will-we-know-second-generation-ai/kak-uznat-vtoroe-pokolenie-ii.ru.md">Как узнать второе поколение ИИ?</a><br>
+<a href="../billions-in-the-shadow/milliardy-v-teni.ru.md">Миллиарды в тени, или Время — деньги?</a><br>
+<a href="../is-agi-really-general/agi-eto-agi.ru.md">AGI — это AGI?</a><br>
+<b>Океан советов ИИ</b> ← вы здесь<br>
+<a href="../ai-and-isotope-words/ii-i-slova-izotopy.ru.md">ИИ и слова-изотопы: когда языку не хватает слов</a><br>
+<a href="../the-illusion-of-ai-understanding/illyuziya-ponimaniya-ii.ru.md">Иллюзия понимания ИИ</a><br>
+<a href="#chapters">о чём каждая глава, и спецификации ↓</a>
+</td></tr></table>
 
 <!-- /index -->
 
@@ -140,32 +152,6 @@ DOI: [10.5281/zenodo.24855763](https://doi.org/10.5281/zenodo.24855763) · гл�
 
 Новое здесь — совет в три шага с признаком ошибки, названным заранее, и поправка всем, кто получил тот же совет.
 
-## Источники
-
-1. TechCrunch. ChatGPT reaches 900M weekly active users. 27 февраля 2026. [techcrunch.com](https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users)
-2. Bloomberg Law. OpenAI Has More Than 1 Billion Users, 2 Million Businesses. 31 июля 2026. [news.bloomberglaw.com](https://news.bloomberglaw.com/artificial-intelligence/openai-has-more-than-1-billion-users-2-million-businesses)
-3. OpenAI. Introducing ChatGPT Health. 7 января 2026. [openai.com — Health](https://openai.com/index/introducing-chatgpt-health/)
-4. Luettgau L. и др. (UK AI Security Institute). People readily follow personal advice from AI but it does not improve their well-being. arXiv:2511.15352, версия 4, 26.08.2026. [arxiv.org/abs/2511.15352](https://arxiv.org/abs/2511.15352)
-5. Han E., Chen J., Sankararaman K. A. и др. (Meta). Reinforcement Learning from User Feedback. arXiv:2505.14946, 2025. [arxiv.org/abs/2505.14946](https://arxiv.org/abs/2505.14946)
-6. OpenAI. Introducing ChatGPT Pulse. 25 сентября 2025. [openai.com — Pulse](https://openai.com/index/introducing-chatgpt-pulse/); о закрытии функции — OpenAI Help Center, ChatGPT Pulse (просмотрено 4.12.2026): [help.openai.com — Pulse](https://help.openai.com/articles/12293630-chatgpt-pulse)
-7. Moffatt v. Air Canada, 2024 BCCRT 149. Гражданский трибунал Британской Колумбии (Канада), 14 февраля 2024. [decisions.civilresolutionbc.ca](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do)
-8. Almond S., Mant D., Thompson M. Diagnostic safety-netting. British Journal of General Practice, 2009, 59(568): 872–874 — три вопроса врача по Р. Нейбору. [doi.org/10.3399/bjgp09X472971](https://doi.org/10.3399/bjgp09X472971)
-9. Dewar J. A. Assumption-Based Planning: A Tool for Reducing Avoidable Surprises. Cambridge University Press, 2002; первая версия — RAND, 1993. [фрагмент — cambridge.org](https://assets.cambridge.org/97805218/06534/excerpt/9780521806534_excerpt.pdf)
-10. Duke A. Quit: The Power of Knowing When to Walk Away. Portfolio/Penguin, 2022; интервью с автором: [coachingforleaders.com](https://coachingforleaders.com/podcast/quit-bad-stuff-faster-annie-duke/)
-11. Cheng M., Yu S., Lee C., Khadpe P., Ibrahim L., Jurafsky D. ELEPHANT: Measuring and understanding social sycophancy in LLMs. arXiv:2505.13995, версия 2, 29.09.2025. [arxiv.org/abs/2505.13995](https://arxiv.org/abs/2505.13995)
-12. Cheng M., Lee C., Khadpe P., Yu S., Han D., Jurafsky D. Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence. arXiv:2510.01395, 01.10.2025. [arxiv.org/abs/2510.01395](https://arxiv.org/abs/2510.01395)
-13. OpenAI Help Center. Scheduled tasks in ChatGPT (просмотрено 4.12.2026). [help.openai.com](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)
-14. Свод федеральных правил США, 49 CFR § 577.7: письмо владельцам о дефекте. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/49/577.7)
-15. Dziak J. J., Nahum-Shani I. Constructing Evidence-Based Tailoring Variables for Adaptive Interventions. arXiv:2506.03054, 2025. [arxiv.org/abs/2506.03054](https://arxiv.org/abs/2506.03054)
-16. Lutz W., Rubel J. A., Schwartz B., Schilling V., Deisenhofer A.-K. Towards integrating personalized feedback research into clinical practice: Development of the Trier Treatment Navigator (TTN). Behaviour Research and Therapy, 2019, 120: 103438. [doi.org/10.1016/j.brat.2019.103438](https://doi.org/10.1016/j.brat.2019.103438)
-17. OnClarity. Answer Recall: описание приложения (просмотрено 2.12.2026). [onclarity.com — Answer Recall](https://www.onclarity.com/app-library/answer-recall)
-
----
-
-[ORCID 0009-0008-5665-9281](https://orcid.org/0009-0008-5665-9281) · лицензия [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · идеи и правки к ранним вариантам: Gemini, Grok, Copilot, DeepSeek, Kimi
-
-Инженерные подробности режима штурмана — в одноимённой спецификации: [doi.org/10.5281/zenodo.24857640](https://doi.org/10.5281/zenodo.24857640).
-
 <!-- index -->
 
 ---
@@ -200,6 +186,40 @@ DOI: [10.5281/zenodo.24855763](https://doi.org/10.5281/zenodo.24855763) · гл�
   Как ИИ и человеку разглядеть смысл слова в тумане взаимодействия.
   - Спецификация: **[Запутанное слово: карта для исследователей](../the-entangled-word/zaputannoe-slovo.ru.md)**
 
-<sub>Этот указатель не входит в текст главы.</sub>
+<sub>Этот указатель не входит в текст главы. Источники главы — ниже.</sub>
+
+---
+
+<!-- /index -->
+
+## Источники
+
+1. TechCrunch. ChatGPT reaches 900M weekly active users. 27 февраля 2026. [techcrunch.com](https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users)
+2. Bloomberg Law. OpenAI Has More Than 1 Billion Users, 2 Million Businesses. 31 июля 2026. [news.bloomberglaw.com](https://news.bloomberglaw.com/artificial-intelligence/openai-has-more-than-1-billion-users-2-million-businesses)
+3. OpenAI. Introducing ChatGPT Health. 7 января 2026. [openai.com — Health](https://openai.com/index/introducing-chatgpt-health/)
+4. Luettgau L. и др. (UK AI Security Institute). People readily follow personal advice from AI but it does not improve their well-being. arXiv:2511.15352, версия 4, 26.08.2026. [arxiv.org/abs/2511.15352](https://arxiv.org/abs/2511.15352)
+5. Han E., Chen J., Sankararaman K. A. и др. (Meta). Reinforcement Learning from User Feedback. arXiv:2505.14946, 2025. [arxiv.org/abs/2505.14946](https://arxiv.org/abs/2505.14946)
+6. OpenAI. Introducing ChatGPT Pulse. 25 сентября 2025. [openai.com — Pulse](https://openai.com/index/introducing-chatgpt-pulse/); о закрытии функции — OpenAI Help Center, ChatGPT Pulse (просмотрено 4.12.2026): [help.openai.com — Pulse](https://help.openai.com/articles/12293630-chatgpt-pulse)
+7. Moffatt v. Air Canada, 2024 BCCRT 149. Гражданский трибунал Британской Колумбии (Канада), 14 февраля 2024. [decisions.civilresolutionbc.ca](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do)
+8. Almond S., Mant D., Thompson M. Diagnostic safety-netting. British Journal of General Practice, 2009, 59(568): 872–874 — три вопроса врача по Р. Нейбору. [doi.org/10.3399/bjgp09X472971](https://doi.org/10.3399/bjgp09X472971)
+9. Dewar J. A. Assumption-Based Planning: A Tool for Reducing Avoidable Surprises. Cambridge University Press, 2002; первая версия — RAND, 1993. [фрагмент — cambridge.org](https://assets.cambridge.org/97805218/06534/excerpt/9780521806534_excerpt.pdf)
+10. Duke A. Quit: The Power of Knowing When to Walk Away. Portfolio/Penguin, 2022; интервью с автором: [coachingforleaders.com](https://coachingforleaders.com/podcast/quit-bad-stuff-faster-annie-duke/)
+11. Cheng M., Yu S., Lee C., Khadpe P., Ibrahim L., Jurafsky D. ELEPHANT: Measuring and understanding social sycophancy in LLMs. arXiv:2505.13995, версия 2, 29.09.2025. [arxiv.org/abs/2505.13995](https://arxiv.org/abs/2505.13995)
+12. Cheng M., Lee C., Khadpe P., Yu S., Han D., Jurafsky D. Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence. arXiv:2510.01395, 01.10.2025. [arxiv.org/abs/2510.01395](https://arxiv.org/abs/2510.01395)
+13. OpenAI Help Center. Scheduled tasks in ChatGPT (просмотрено 4.12.2026). [help.openai.com](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)
+14. Свод федеральных правил США, 49 CFR § 577.7: письмо владельцам о дефекте. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/49/577.7)
+15. Dziak J. J., Nahum-Shani I. Constructing Evidence-Based Tailoring Variables for Adaptive Interventions. arXiv:2506.03054, 2025. [arxiv.org/abs/2506.03054](https://arxiv.org/abs/2506.03054)
+16. Lutz W., Rubel J. A., Schwartz B., Schilling V., Deisenhofer A.-K. Towards integrating personalized feedback research into clinical practice: Development of the Trier Treatment Navigator (TTN). Behaviour Research and Therapy, 2019, 120: 103438. [doi.org/10.1016/j.brat.2019.103438](https://doi.org/10.1016/j.brat.2019.103438)
+17. OnClarity. Answer Recall: описание приложения (просмотрено 2.12.2026). [onclarity.com — Answer Recall](https://www.onclarity.com/app-library/answer-recall)
+
+---
+
+[ORCID 0009-0008-5665-9281](https://orcid.org/0009-0008-5665-9281) · лицензия [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · идеи и правки к ранним вариантам: Gemini, Grok, Copilot, DeepSeek, Kimi
+
+Инженерные подробности режима штурмана — в одноимённой спецификации: [doi.org/10.5281/zenodo.24857640](https://doi.org/10.5281/zenodo.24857640).
+
+<!-- index -->
+
+[все главы ↑](#chapters)
 
 <!-- /index -->

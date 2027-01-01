@@ -1,6 +1,19 @@
 <!-- index -->
 
-[Книга-куст](../../README.md) · [все главы ↓](#chapters) · [English](law-of-returned-outcomes.md)
+<table><tr><td>
+<b>Все главы «Книги-куста»</b> · <a href="../../README.md">о книге</a> · <a href="law-of-returned-outcomes.md">English</a><br>
+<a href="../the-ai-daisy/romashka-ii.ru.md">Ромашка ИИ: любит? не любит?</a><br>
+<a href="../01-snakes-tongue/yazyk-zmei.ru.md">Язык змеи</a><br>
+<a href="../second-generation-of-ai/vtoroe-pokolenie-ii.ru.md">Второе поколение ИИ</a><br>
+<a href="../how-will-we-know-second-generation-ai/kak-uznat-vtoroe-pokolenie-ii.ru.md">Как узнать второе поколение ИИ?</a><br>
+<a href="../billions-in-the-shadow/milliardy-v-teni.ru.md">Миллиарды в тени, или Время — деньги?</a><br>
+<a href="../is-agi-really-general/agi-eto-agi.ru.md">AGI — это AGI?</a><br>
+&nbsp;&nbsp;Спецификация: <b>Закон возврата исходов</b> ← вы здесь<br>
+<a href="../an-ocean-of-ai-advice/okean-sovetov-ii.ru.md">Океан советов ИИ</a><br>
+<a href="../ai-and-isotope-words/ii-i-slova-izotopy.ru.md">ИИ и слова-изотопы: когда языку не хватает слов</a><br>
+<a href="../the-illusion-of-ai-understanding/illyuziya-ponimaniya-ii.ru.md">Иллюзия понимания ИИ</a><br>
+<a href="#chapters">о чём каждая глава, и спецификации ↓</a>
+</td></tr></table>
 
 <!-- /index -->
 
@@ -287,6 +300,46 @@ DOI: [10.5281/zenodo.24503618](https://doi.org/10.5281/zenodo.24503618) · гл�
 
 Источники сверены 16–23 ноября 2026 года.
 
+<!-- index -->
+
+---
+
+<a name="chapters"></a>
+
+## Все главы «Книги-куста»
+
+Книга растёт кустом, и главного ствола у неё нет: из любой главы можно перейти в любую другую.
+
+- **[Ромашка ИИ: любит? не любит?](../the-ai-daisy/romashka-ii.ru.md)**  
+  Три поколения ИИ, или почему машину не построить без опыта тех, кто ею пользуется. Корневое эссе книги.
+- **[Язык змеи](../01-snakes-tongue/yazyk-zmei.ru.md)**  
+  Пишут две речи, отвечает один человек.
+- **[Второе поколение ИИ](../second-generation-of-ai/vtoroe-pokolenie-ii.ru.md)**  
+  Важна не мощь и не скорость новых ИИ, а «Не навреди».
+- **[Как узнать второе поколение ИИ?](../how-will-we-know-second-generation-ai/kak-uznat-vtoroe-pokolenie-ii.ru.md)**  
+  «Зелёные помидоры ИИ», или почему второе поколение ИИ вырастет не из нового «железа», а из живой работы людей с ним.
+- **[Миллиарды в тени, или Время — деньги?](../billions-in-the-shadow/milliardy-v-teni.ru.md)**  
+  Миллиарды пользователей ИИ уже участвуют в его производстве, но вкладом это пока не считают ни они сами, ни производители ИИ.
+  - Спецификация: **[Общество пользователей ИИ и банк уроков](../ai-users-society/obshchestvo-polzovateley-ii.ru.md)**
+- **[AGI — это AGI?](../is-agi-really-general/agi-eto-agi.ru.md)**  
+  AGI меряют экзаменами, а совет проверяется тем, что было потом.
+  - Спецификация: **Закон возврата исходов** ← вы здесь
+- **[Океан советов ИИ](../an-ocean-of-ai-advice/okean-sovetov-ii.ru.md)**  
+  Совет — это прогноз. Каким он должен быть, чтобы не навредить.
+  - Спецификация: **[Режим штурмана](../navigator-mode/rezhim-shturmana.ru.md)**
+- **[ИИ и слова-изотопы: когда языку не хватает слов](../ai-and-isotope-words/ii-i-slova-izotopy.ru.md)**  
+  Как не путать внутренний мир машины с человеческим и изучать то, что лежит на границе двух миров.
+  - Спецификация: **[Ц-метка и паспорт гибридного текста](../d-marker/ts-metka.ru.md)**
+- **[Иллюзия понимания ИИ](../the-illusion-of-ai-understanding/illyuziya-ponimaniya-ii.ru.md)**  
+  Как ИИ и человеку разглядеть смысл слова в тумане взаимодействия.
+  - Спецификация: **[Запутанное слово: карта для исследователей](../the-entangled-word/zaputannoe-slovo.ru.md)**
+
+<sub>Этот указатель не входит в текст главы. Источники главы — ниже.</sub>
+
+---
+
+<!-- /index -->
+
 ## Источники
 
 1. [И. Капустин. AGI — это AGI? Эссе, версия 1.0 (прежнее название — «Отличник без ординатуры») — Zenodo](https://doi.org/10.5281/zenodo.24502733)
@@ -413,38 +466,6 @@ DOI: [10.5281/zenodo.24503618](https://doi.org/10.5281/zenodo.24503618) · гл�
 
 <!-- index -->
 
----
-
-<a name="chapters"></a>
-
-## Все главы «Книги-куста»
-
-Книга растёт кустом, и главного ствола у неё нет: из любой главы можно перейти в любую другую.
-
-- **[Ромашка ИИ: любит? не любит?](../the-ai-daisy/romashka-ii.ru.md)**  
-  Три поколения ИИ, или почему машину не построить без опыта тех, кто ею пользуется. Корневое эссе книги.
-- **[Язык змеи](../01-snakes-tongue/yazyk-zmei.ru.md)**  
-  Пишут две речи, отвечает один человек.
-- **[Второе поколение ИИ](../second-generation-of-ai/vtoroe-pokolenie-ii.ru.md)**  
-  Важна не мощь и не скорость новых ИИ, а «Не навреди».
-- **[Как узнать второе поколение ИИ?](../how-will-we-know-second-generation-ai/kak-uznat-vtoroe-pokolenie-ii.ru.md)**  
-  «Зелёные помидоры ИИ», или почему второе поколение ИИ вырастет не из нового «железа», а из живой работы людей с ним.
-- **[Миллиарды в тени, или Время — деньги?](../billions-in-the-shadow/milliardy-v-teni.ru.md)**  
-  Миллиарды пользователей ИИ уже участвуют в его производстве, но вкладом это пока не считают ни они сами, ни производители ИИ.
-  - Спецификация: **[Общество пользователей ИИ и банк уроков](../ai-users-society/obshchestvo-polzovateley-ii.ru.md)**
-- **[AGI — это AGI?](../is-agi-really-general/agi-eto-agi.ru.md)**  
-  AGI меряют экзаменами, а совет проверяется тем, что было потом.
-  - Спецификация: **Закон возврата исходов** ← вы здесь
-- **[Океан советов ИИ](../an-ocean-of-ai-advice/okean-sovetov-ii.ru.md)**  
-  Совет — это прогноз. Каким он должен быть, чтобы не навредить.
-  - Спецификация: **[Режим штурмана](../navigator-mode/rezhim-shturmana.ru.md)**
-- **[ИИ и слова-изотопы: когда языку не хватает слов](../ai-and-isotope-words/ii-i-slova-izotopy.ru.md)**  
-  Как не путать внутренний мир машины с человеческим и изучать то, что лежит на границе двух миров.
-  - Спецификация: **[Ц-метка и паспорт гибридного текста](../d-marker/ts-metka.ru.md)**
-- **[Иллюзия понимания ИИ](../the-illusion-of-ai-understanding/illyuziya-ponimaniya-ii.ru.md)**  
-  Как ИИ и человеку разглядеть смысл слова в тумане взаимодействия.
-  - Спецификация: **[Запутанное слово: карта для исследователей](../the-entangled-word/zaputannoe-slovo.ru.md)**
-
-<sub>Этот указатель не входит в текст главы.</sub>
+[все главы ↑](#chapters)
 
 <!-- /index -->

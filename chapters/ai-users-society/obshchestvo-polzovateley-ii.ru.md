@@ -1,6 +1,19 @@
 <!-- index -->
 
-[Книга-куст](../../README.md) · [все главы ↓](#chapters) · [English](ai-users-society-and-lesson-bank.md)
+<table><tr><td>
+<b>Все главы «Книги-куста»</b> · <a href="../../README.md">о книге</a> · <a href="ai-users-society-and-lesson-bank.md">English</a><br>
+<a href="../the-ai-daisy/romashka-ii.ru.md">Ромашка ИИ: любит? не любит?</a><br>
+<a href="../01-snakes-tongue/yazyk-zmei.ru.md">Язык змеи</a><br>
+<a href="../second-generation-of-ai/vtoroe-pokolenie-ii.ru.md">Второе поколение ИИ</a><br>
+<a href="../how-will-we-know-second-generation-ai/kak-uznat-vtoroe-pokolenie-ii.ru.md">Как узнать второе поколение ИИ?</a><br>
+<a href="../billions-in-the-shadow/milliardy-v-teni.ru.md">Миллиарды в тени, или Время — деньги?</a><br>
+&nbsp;&nbsp;Спецификация: <b>Общество пользователей ИИ и банк уроков</b> ← вы здесь<br>
+<a href="../is-agi-really-general/agi-eto-agi.ru.md">AGI — это AGI?</a><br>
+<a href="../an-ocean-of-ai-advice/okean-sovetov-ii.ru.md">Океан советов ИИ</a><br>
+<a href="../ai-and-isotope-words/ii-i-slova-izotopy.ru.md">ИИ и слова-изотопы: когда языку не хватает слов</a><br>
+<a href="../the-illusion-of-ai-understanding/illyuziya-ponimaniya-ii.ru.md">Иллюзия понимания ИИ</a><br>
+<a href="#chapters">о чём каждая глава, и спецификации ↓</a>
+</td></tr></table>
 
 <!-- /index -->
 
@@ -234,30 +247,6 @@
 
 Редакция v1.1 подстроена под сводное эссе. Разделы выстроены в порядке «счёт, признание, правила», и счёт стал отдельной обязанностью банка (ПС-12). Из спецификаций, которые Claude и Mistral написали от лица ИИ, взяты четыре правила — половина урока не выдаётся за целый (ПС-08); об исходе спрашивает не тот, кто давал совет (ПС-09); признание числом в карточке выпуска (ПС-13); проверка на отложенных уроках (ПС-50) — и форма расписки для пунктов, где одна сторона обязуется перед другой: что обещано, как проверить, чего не обещано (ПС-04, ПС-13, ПС-24, ПС-33, ПС-34, ПС-48, ПС-50). Добавлены обстоятельства в составе урока, разрешение каждого производителя, чьи ответы есть в записи, различие между патронажем организации и покровительством автору и определение листа счёта выпуска. В ноябре 2026 года, до публикации, добавлены уроки прежних сборов (раздел 14), долгий исход в списке ПС-49 и два открытых вопроса — об инструкции к ИИ и о защите донора; в раздел 14 вошёл и опыт платы за исход. Тогда же уточнены ПС-26 (к чему банк вправе вернуться) и ПС-27 (инструменты самого банка). После внешнего разбора эссе в открытые вопросы добавлены ещё два: честнее ли независимый сбор исходов и какой мерой сравнивать модели на отложенных уроках.
 
-## Источники и связанные работы
-
-Источники проверены 7–11 ноября 2026 года. Ни один из них не является нормой этой спецификации.
-
-1. Капустин И. «Миллиарды в тени, или Время — деньги?». Эссе. 2026 — эссе-спутник этой спецификации (DOI [10.5281/zenodo.24155817](https://doi.org/10.5281/zenodo.24155817)).
-2. Waring M. If Women Counted: A New Feminist Economics. 1988 — неоплачиваемая домашняя работа вне системы национальных счетов ООН. О влиянии книги и о появлении вспомогательных счетов для такого труда: Saunders C., Dalziel P. Twenty-Five Years of Counting for Nothing: Waring's Critique of National Accounts. Feminist Economics, 23(2), 2017, 200–218.
-3. Капустин И. «Условия допуска» (SPEC-ADMISSION) v0.1. 2026. DOI [10.5281/zenodo.22924859](https://doi.org/10.5281/zenodo.22924859).
-4. Капустин И. «Карта шага» v0.1. 2026. DOI [10.5281/zenodo.23856698](https://doi.org/10.5281/zenodo.23856698).
-5. Общий регламент ЕС о защите данных (GDPR), ст. 20 — право на переносимость персональных данных.
-6. Creative Commons Attribution 4.0 International, разд. 2(b)(2) — патентные права и права на товарные знаки по лицензии не передаются.
-7. Titmuss R. The Gift Relationship: From Human Blood to Social Policy. 1970 — донорство даром и за плату.
-8. Anthropic. Consumer Terms of Service (действуют с 08.10.2025): обучение на материалах пользователя, если он не отключил эту настройку; передача пользователю прав на ответы ИИ; запрет использовать сервис для разработки и обучения конкурирующих моделей. Похожие условия — в OpenAI Terms of Use.
-9. Закон Бая — Доула (Bayh–Dole Act), США, 1980.
-10. Stanford Office of Technology Licensing. OTL's Process — доля изобретателей около трети распределяемых поступлений.
-11. Лицензионные условия Unreal Engine (Epic Games): 5% выручки после первого миллиона долларов.
-12. UNIDROIT. Principles of International Commercial Contracts (2016), ст. 6.2.2–6.2.3 — пересмотр договора при существенном изменении обстоятельств (hardship).
-13. Crom R., Sullivan J. Effects of Changes in Vertical Coordination on Pork Production and Prices. Agricultural Economic Report, USDA ERS, 1975 (RePEc: ags/uerser/307546) — долгие контракты сами по себе цикл не гасят.
-14. National Labor Relations Act (закон Вагнера), США, 1935, разд. 8(a)(2) — запрет профсоюзов, подчинённых работодателю.
-15. Encyclopaedia Britannica: Ernest Amory Codman — «идея конечного результата», собственная больница (1911–1918), комитет по стандартизации больниц, реестр костных сарком; Mallon W. J. Ernest Amory Codman: The End Result of a Life in Medicine. W. B. Saunders, 2000.
-16. NASA. Aviation Safety Reporting System: CALLBACK № 555, апрель 2026 — 50 лет системы и её четыре принципа; Hooey B. NASA ASRS 1976–2021. NASA Ames, 2021 — более 1,8 млн отчётов; FAA Advisory Circular 00-46F и 14 CFR 91.25 — защита автора, квитанция и обезличивание; AOPA Flight Training, сентябрь 2018 — программа регулятора 1975 года без отчётов за полгода.
-17. GAO. NASA: Better Mechanisms Needed for Sharing Lessons Learned. GAO-02-195, 2002; NASA Office of Inspector General. Review of NASA’s Lessons Learned Information System. IG-12-012, 2012.
-18. Rolls-Royce. Rolls-Royce celebrates 50th anniversary of Power-by-the-Hour. 30.10.2012 — с 1962 года обслуживание двигателя за фиксированную плату за час полёта; в программе CorporateCare (с 2002 года) — слежение за двигателем в полёте по бортовым датчикам.
-19. Zendesk. Zendesk First in CX Industry to offer Outcome-Based Pricing for AI Agents. 28.08.2024 — плата только за обращения, которые ИИ-агент решил сам; Intercom. Fin AI Agent outcomes (справочная статья) — 0,99 доллара за исход; «решением» считается и случай, когда клиент ушёл из разговора, не попросив помощи дальше.
-
 <!-- index -->
 
 ---
@@ -292,6 +281,38 @@
   Как ИИ и человеку разглядеть смысл слова в тумане взаимодействия.
   - Спецификация: **[Запутанное слово: карта для исследователей](../the-entangled-word/zaputannoe-slovo.ru.md)**
 
-<sub>Этот указатель не входит в текст главы.</sub>
+<sub>Этот указатель не входит в текст главы. Источники главы — ниже.</sub>
+
+---
+
+<!-- /index -->
+
+## Источники и связанные работы
+
+Источники проверены 7–11 ноября 2026 года. Ни один из них не является нормой этой спецификации.
+
+1. Капустин И. «Миллиарды в тени, или Время — деньги?». Эссе. 2026 — эссе-спутник этой спецификации (DOI [10.5281/zenodo.24155817](https://doi.org/10.5281/zenodo.24155817)).
+2. Waring M. If Women Counted: A New Feminist Economics. 1988 — неоплачиваемая домашняя работа вне системы национальных счетов ООН. О влиянии книги и о появлении вспомогательных счетов для такого труда: Saunders C., Dalziel P. Twenty-Five Years of Counting for Nothing: Waring's Critique of National Accounts. Feminist Economics, 23(2), 2017, 200–218.
+3. Капустин И. «Условия допуска» (SPEC-ADMISSION) v0.1. 2026. DOI [10.5281/zenodo.22924859](https://doi.org/10.5281/zenodo.22924859).
+4. Капустин И. «Карта шага» v0.1. 2026. DOI [10.5281/zenodo.23856698](https://doi.org/10.5281/zenodo.23856698).
+5. Общий регламент ЕС о защите данных (GDPR), ст. 20 — право на переносимость персональных данных.
+6. Creative Commons Attribution 4.0 International, разд. 2(b)(2) — патентные права и права на товарные знаки по лицензии не передаются.
+7. Titmuss R. The Gift Relationship: From Human Blood to Social Policy. 1970 — донорство даром и за плату.
+8. Anthropic. Consumer Terms of Service (действуют с 08.10.2025): обучение на материалах пользователя, если он не отключил эту настройку; передача пользователю прав на ответы ИИ; запрет использовать сервис для разработки и обучения конкурирующих моделей. Похожие условия — в OpenAI Terms of Use.
+9. Закон Бая — Доула (Bayh–Dole Act), США, 1980.
+10. Stanford Office of Technology Licensing. OTL's Process — доля изобретателей около трети распределяемых поступлений.
+11. Лицензионные условия Unreal Engine (Epic Games): 5% выручки после первого миллиона долларов.
+12. UNIDROIT. Principles of International Commercial Contracts (2016), ст. 6.2.2–6.2.3 — пересмотр договора при существенном изменении обстоятельств (hardship).
+13. Crom R., Sullivan J. Effects of Changes in Vertical Coordination on Pork Production and Prices. Agricultural Economic Report, USDA ERS, 1975 (RePEc: ags/uerser/307546) — долгие контракты сами по себе цикл не гасят.
+14. National Labor Relations Act (закон Вагнера), США, 1935, разд. 8(a)(2) — запрет профсоюзов, подчинённых работодателю.
+15. Encyclopaedia Britannica: Ernest Amory Codman — «идея конечного результата», собственная больница (1911–1918), комитет по стандартизации больниц, реестр костных сарком; Mallon W. J. Ernest Amory Codman: The End Result of a Life in Medicine. W. B. Saunders, 2000.
+16. NASA. Aviation Safety Reporting System: CALLBACK № 555, апрель 2026 — 50 лет системы и её четыре принципа; Hooey B. NASA ASRS 1976–2021. NASA Ames, 2021 — более 1,8 млн отчётов; FAA Advisory Circular 00-46F и 14 CFR 91.25 — защита автора, квитанция и обезличивание; AOPA Flight Training, сентябрь 2018 — программа регулятора 1975 года без отчётов за полгода.
+17. GAO. NASA: Better Mechanisms Needed for Sharing Lessons Learned. GAO-02-195, 2002; NASA Office of Inspector General. Review of NASA’s Lessons Learned Information System. IG-12-012, 2012.
+18. Rolls-Royce. Rolls-Royce celebrates 50th anniversary of Power-by-the-Hour. 30.10.2012 — с 1962 года обслуживание двигателя за фиксированную плату за час полёта; в программе CorporateCare (с 2002 года) — слежение за двигателем в полёте по бортовым датчикам.
+19. Zendesk. Zendesk First in CX Industry to offer Outcome-Based Pricing for AI Agents. 28.08.2024 — плата только за обращения, которые ИИ-агент решил сам; Intercom. Fin AI Agent outcomes (справочная статья) — 0,99 доллара за исход; «решением» считается и случай, когда клиент ушёл из разговора, не попросив помощи дальше.
+
+<!-- index -->
+
+[все главы ↑](#chapters)
 
 <!-- /index -->

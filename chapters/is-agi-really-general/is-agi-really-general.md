@@ -1,6 +1,18 @@
 <!-- index -->
 
-[The Bush Book](../../README.md) · [all chapters ↓](#chapters) · [Русский](agi-eto-agi.ru.md)
+<table><tr><td>
+<b>All chapters of The Bush Book</b> · <a href="../../README.md">about the book</a> · <a href="agi-eto-agi.ru.md">Русский</a><br>
+<a href="../the-ai-daisy/the-ai-daisy.md">The AI Daisy: Loves Me? Loves Me Not?</a><br>
+<a href="../01-snakes-tongue/the-snakes-tongue.md">The Snake’s Tongue</a><br>
+<a href="../second-generation-of-ai/the-second-generation-of-ai.md">The Second Generation of AI</a><br>
+<a href="../how-will-we-know-second-generation-ai/how-will-we-know-second-generation-ai.md">How Will We Know Second-Generation AI?</a><br>
+<a href="../billions-in-the-shadow/billions-in-the-shadow.md">Billions in the Shadow, or Time Is Money?</a><br>
+<b>Is AGI Really General?</b> ← you are here<br>
+<a href="../an-ocean-of-ai-advice/an-ocean-of-ai-advice.md">An Ocean of AI Advice</a><br>
+<a href="../ai-and-isotope-words/ai-and-isotope-words.md">AI and Isotope Words: When Language Runs Out of Words</a><br>
+<a href="../the-illusion-of-ai-understanding/the-illusion-of-ai-understanding.md">The Illusion of AI Understanding</a><br>
+<a href="#chapters">about each chapter, and the specifications ↓</a>
+</td></tr></table>
 
 <!-- /index -->
 
@@ -118,30 +130,6 @@ By the exams — yes. AGI‑1 will most likely be built, and it will be of great
 
 It will pass the exams on its own. Residency — the practice of forecasting under the rule “do no harm” — only we, its users, can give it, and only we can say whether it has completed it. It has to begin now. Time is not only money: what is lost cannot be returned.
 
-## References
-
-1. [Hendrycks D. and 32 co-authors. A Definition of AGI (2025) — arXiv](https://arxiv.org/abs/2510.18212)
-2. [Morris M. R. et al. Levels of AGI: Operationalizing Progress on the Path to AGI (Google DeepMind, 2023) — arXiv](https://arxiv.org/abs/2311.02462)
-3. [Cheng M., Lee C., Khadpe P., Yu S., Han D., Jurafsky D. Sycophantic AI decreases prosocial intentions and promotes dependence (Science, vol. 391, 26 March 2026)](https://doi.org/10.1126/science.aec8352)
-4. [Luettgau L., Cheung V., Dubois M. et al. People readily follow personal advice from AI but it does not improve their well-being (UK AI Security Institute, 2025; version 4 — 2026) — arXiv](https://arxiv.org/abs/2511.15352)
-5. [Ouyang et al. Training language models to follow instructions with human feedback (2022) — arXiv](https://arxiv.org/abs/2203.02155)
-6. [Goodhart’s law — Wikipedia](https://en.wikipedia.org/wiki/Goodhart%27s_law)
-7. [Hamdy F. C., Donovan J. L., Lane J. A. et al. Fifteen-Year Outcomes after Monitoring, Surgery, or Radiotherapy for Prostate Cancer (New England Journal of Medicine, 2023, vol. 388, pp. 1547–1558)](https://doi.org/10.1056/NEJMoa2214122)
-8. [Donovan J. L., Hamdy F. C., Lane J. A. et al. Patient-Reported Outcomes 12 Years after Localized Prostate Cancer Treatment (NEJM Evidence, 2023, vol. 2)](https://doi.org/10.1056/EVIDoa2300018)
-9. [Citron D. Plan ahead with scheduled actions in the Gemini app — Google, 6 June 2025](https://blog.google/products-and-platforms/products/gemini/scheduled-actions-gemini-app/)
-10. [OpenAI: “Our models now reach more than one billion active users” (31 July 2026) — TechRepublic](https://www.techrepublic.com/article/news-openai-1-billion-users/)
-11. [Silver D., Sutton R. S. Welcome to the Era of Experience (2025), section “Rewards”](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf)
-12. [Turtel B., Franklin D., Schoenegger P. LLMs Can Teach Themselves to Better Predict the Future (2025) — arXiv](https://arxiv.org/abs/2502.05253)
-13. [AI models have likely reached parity with superforecasters on ForecastBench — Forecasting Research Institute, 16 July 2026](https://forecastingresearch.substack.com/p/ai-models-have-likely-reached-parity)
-14. [Kapustin I. The Law of Returned Outcomes: Statement, Scope, Testing. Specification, version 1.0 — Zenodo](https://doi.org/10.5281/zenodo.24503618)
-15. [Kapustin I. How Will We Know Second-Generation AI? (“AI’s Green Tomatoes”) — Zenodo](https://doi.org/10.5281/zenodo.23440070)
-16. [Kapustin I. The AI Daisy: Loves Me? Loves Me Not? — Zenodo](https://doi.org/10.5281/zenodo.23855990)
-17. [Kapustin I. Billions in the Shadow, or Time Is Money? — Zenodo](https://doi.org/10.5281/zenodo.24155817)
-18. [Jiang Y. et al. From Verifiable Dot to Reward Chain: Harnessing Verifiable Reference-based Rewards for Reinforcement Learning of Open-ended Generation (ICLR 2026) — arXiv](https://arxiv.org/abs/2601.18533)
-19. [Mather M., Shafir E., Johnson M. K. Misremembrance of options past: Source monitoring and choice (Psychological Science, 2000, vol. 11, no. 2)](https://doi.org/10.1111/1467-9280.00228)
-
-The scene with the letter to the brother, the idea of having the machine write down its expectation before the outcome, and the warning about the “success” checkbox grew out of a version of the essay that ChatGPT wrote at the author’s request. The warnings about memory and about outcomes going out of date come from Gemini’s review. The diagram is based on the author’s drawing. The replies of ChatGPT, Mistral and Gemini are unpublished. Sources were checked on 20–22 November 2026. Translated from the Russian original with Claude on 23 November 2026.
-
 <!-- index -->
 
 ---
@@ -176,6 +164,38 @@ The book grows like a bush and has no main trunk: from any chapter you can go st
   How AI and humans can make out the meaning of a word in the fog of their interaction.
   - Specification: **[The Entangled Word: A Map for Researchers](../the-entangled-word/the-entangled-word.md)**
 
-<sub>This index is not part of the text of the chapter.</sub>
+<sub>This index is not part of the text of the chapter. The sources of the chapter are below.</sub>
+
+---
+
+<!-- /index -->
+
+## References
+
+1. [Hendrycks D. and 32 co-authors. A Definition of AGI (2025) — arXiv](https://arxiv.org/abs/2510.18212)
+2. [Morris M. R. et al. Levels of AGI: Operationalizing Progress on the Path to AGI (Google DeepMind, 2023) — arXiv](https://arxiv.org/abs/2311.02462)
+3. [Cheng M., Lee C., Khadpe P., Yu S., Han D., Jurafsky D. Sycophantic AI decreases prosocial intentions and promotes dependence (Science, vol. 391, 26 March 2026)](https://doi.org/10.1126/science.aec8352)
+4. [Luettgau L., Cheung V., Dubois M. et al. People readily follow personal advice from AI but it does not improve their well-being (UK AI Security Institute, 2025; version 4 — 2026) — arXiv](https://arxiv.org/abs/2511.15352)
+5. [Ouyang et al. Training language models to follow instructions with human feedback (2022) — arXiv](https://arxiv.org/abs/2203.02155)
+6. [Goodhart’s law — Wikipedia](https://en.wikipedia.org/wiki/Goodhart%27s_law)
+7. [Hamdy F. C., Donovan J. L., Lane J. A. et al. Fifteen-Year Outcomes after Monitoring, Surgery, or Radiotherapy for Prostate Cancer (New England Journal of Medicine, 2023, vol. 388, pp. 1547–1558)](https://doi.org/10.1056/NEJMoa2214122)
+8. [Donovan J. L., Hamdy F. C., Lane J. A. et al. Patient-Reported Outcomes 12 Years after Localized Prostate Cancer Treatment (NEJM Evidence, 2023, vol. 2)](https://doi.org/10.1056/EVIDoa2300018)
+9. [Citron D. Plan ahead with scheduled actions in the Gemini app — Google, 6 June 2025](https://blog.google/products-and-platforms/products/gemini/scheduled-actions-gemini-app/)
+10. [OpenAI: “Our models now reach more than one billion active users” (31 July 2026) — TechRepublic](https://www.techrepublic.com/article/news-openai-1-billion-users/)
+11. [Silver D., Sutton R. S. Welcome to the Era of Experience (2025), section “Rewards”](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf)
+12. [Turtel B., Franklin D., Schoenegger P. LLMs Can Teach Themselves to Better Predict the Future (2025) — arXiv](https://arxiv.org/abs/2502.05253)
+13. [AI models have likely reached parity with superforecasters on ForecastBench — Forecasting Research Institute, 16 July 2026](https://forecastingresearch.substack.com/p/ai-models-have-likely-reached-parity)
+14. [Kapustin I. The Law of Returned Outcomes: Statement, Scope, Testing. Specification, version 1.0 — Zenodo](https://doi.org/10.5281/zenodo.24503618)
+15. [Kapustin I. How Will We Know Second-Generation AI? (“AI’s Green Tomatoes”) — Zenodo](https://doi.org/10.5281/zenodo.23440070)
+16. [Kapustin I. The AI Daisy: Loves Me? Loves Me Not? — Zenodo](https://doi.org/10.5281/zenodo.23855990)
+17. [Kapustin I. Billions in the Shadow, or Time Is Money? — Zenodo](https://doi.org/10.5281/zenodo.24155817)
+18. [Jiang Y. et al. From Verifiable Dot to Reward Chain: Harnessing Verifiable Reference-based Rewards for Reinforcement Learning of Open-ended Generation (ICLR 2026) — arXiv](https://arxiv.org/abs/2601.18533)
+19. [Mather M., Shafir E., Johnson M. K. Misremembrance of options past: Source monitoring and choice (Psychological Science, 2000, vol. 11, no. 2)](https://doi.org/10.1111/1467-9280.00228)
+
+The scene with the letter to the brother, the idea of having the machine write down its expectation before the outcome, and the warning about the “success” checkbox grew out of a version of the essay that ChatGPT wrote at the author’s request. The warnings about memory and about outcomes going out of date come from Gemini’s review. The diagram is based on the author’s drawing. The replies of ChatGPT, Mistral and Gemini are unpublished. Sources were checked on 20–22 November 2026. Translated from the Russian original with Claude on 23 November 2026.
+
+<!-- index -->
+
+[all chapters ↑](#chapters)
 
 <!-- /index -->

@@ -1,6 +1,19 @@
 <!-- index -->
 
-[Книга-куст](../../README.md) · [все главы ↓](#chapters) · [English](d-marker.md)
+<table><tr><td>
+<b>Все главы «Книги-куста»</b> · <a href="../../README.md">о книге</a> · <a href="d-marker.md">English</a><br>
+<a href="../the-ai-daisy/romashka-ii.ru.md">Ромашка ИИ: любит? не любит?</a><br>
+<a href="../01-snakes-tongue/yazyk-zmei.ru.md">Язык змеи</a><br>
+<a href="../second-generation-of-ai/vtoroe-pokolenie-ii.ru.md">Второе поколение ИИ</a><br>
+<a href="../how-will-we-know-second-generation-ai/kak-uznat-vtoroe-pokolenie-ii.ru.md">Как узнать второе поколение ИИ?</a><br>
+<a href="../billions-in-the-shadow/milliardy-v-teni.ru.md">Миллиарды в тени, или Время — деньги?</a><br>
+<a href="../is-agi-really-general/agi-eto-agi.ru.md">AGI — это AGI?</a><br>
+<a href="../an-ocean-of-ai-advice/okean-sovetov-ii.ru.md">Океан советов ИИ</a><br>
+<a href="../ai-and-isotope-words/ii-i-slova-izotopy.ru.md">ИИ и слова-изотопы: когда языку не хватает слов</a><br>
+&nbsp;&nbsp;Спецификация: <b>Ц-метка и паспорт гибридного текста</b> ← вы здесь<br>
+<a href="../the-illusion-of-ai-understanding/illyuziya-ponimaniya-ii.ru.md">Иллюзия понимания ИИ</a><br>
+<a href="#chapters">о чём каждая глава, и спецификации ↓</a>
+</td></tr></table>
 
 <!-- /index -->
 
@@ -215,36 +228,6 @@
 - Как назвать само явление. «Слово-изотоп» — образ, а не термин: в языкознании слово «изотопия» уже занято, так называют повтор одного смысла, который делает текст связным [25]. Предлагались и другие имена, например «инотоп»; какое приживётся, решит практика.
 - Помогает ли метка выражать мысль и понимать её точнее. Это покажет практика: авторы и читатели попробуют её сами.
 
-## Источники
-
-Ссылки проверены 14 декабря 2026 года.
-
-1. Капустин И. ИИ и слова-изотопы: когда языку не хватает слов. Эссе, версия 1.0. Zenodo, 2026. [doi.org/10.5281/zenodo.25202559](https://doi.org/10.5281/zenodo.25202559)
-2. Urea Breath Test. StatPearls, обновлено 23 февраля 2024 года — о дыхательном тесте с мочевиной, меченной углеродом-13. [statpearls.com/point-of-care/30802](https://www.statpearls.com/point-of-care/30802)
-3. Anthropic. Claude Opus 4 and 4.1 can now end a rare subset of conversations. 15 августа 2025. [anthropic.com/research/end-subset-conversations](https://www.anthropic.com/research/end-subset-conversations)
-4. OpenAI. Memory and new controls for ChatGPT. 13 февраля 2024 года, с позднейшими дополнениями — о памяти, которая переходит из разговора в разговор. [openai.com/index/memory-and-new-controls-for-chatgpt](https://openai.com/index/memory-and-new-controls-for-chatgpt/)
-5. Germanium. Scientific American, 1886 — о германии, который Клеменс Винклер открыл в начале 1886 года, и о его совпадении с «экасилицием», свойства которого Менделеев предсказал в 1871 году. [scientificamerican.com/article/germanium](https://www.scientificamerican.com/article/germanium/)
-6. Kim E. M., Garg A., Peng K., Garg N. Correlated Errors in Large Language Models. ICML 2025, PMLR 267: 30038–30066. [proceedings.mlr.press/v267/kim25e.html](https://proceedings.mlr.press/v267/kim25e.html)
-7. Lindsey J. (Anthropic). Emergent Introspective Awareness in Large Language Models. Transformer Circuits Thread, 29 октября 2025. [transformer-circuits.pub/2025/introspection](https://transformer-circuits.pub/2025/introspection/index.html)
-8. IPCC, 2013. Технический доклад Рабочей группы I, рамка TS.1 «Treatment of Uncertainty» (учебная копия фрагмента). [sites.pitt.edu — фрагмент](https://sites.pitt.edu/~jdnorton/teaching/2682_confirmation/2017/slides/IPCC2014%20Uncertainty%20Fragment.pdf)
-9. Mastrandrea M. D. и др. Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on Consistent Treatment of Uncertainties. IPCC, 2010. [ipcc.ch — uncertainty guidance note](https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf)
-10. Farquhar S., Kossen J., Kuhn L., Gal Y. Detecting hallucinations in large language models using semantic entropy. Nature, 2024, 630: 625–630. [doi.org/10.1038/s41586-024-07421-0](https://doi.org/10.1038/s41586-024-07421-0)
-11. Google Design. All That Sparkles Is AI — о том, как «искра» стала знаком ИИ в продуктах Google. [design.google/library/ai-sparkle-icon-research-pozos-schmidt](https://design.google/library/ai-sparkle-icon-research-pozos-schmidt)
-12. IBM Research. AI is changing how we work — is it time to change how we credit AI’s involvement? 13 мая 2025 — об AI Attribution Toolkit. [research.ibm.com/blog/AI-attribution-toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit)
-13. Anthropic. How Claude’s text watermark works. 14 августа 2026. [anthropic.com/news/claude-text-watermark](https://www.anthropic.com/news/claude-text-watermark)
-14. Регламент (ЕС) 2024/1689 об искусственном интеллекте, статья 50 — по тексту на сайте службы поддержки Европейской комиссии. [ai-act-service-desk.ec.europa.eu — Article 50](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50)
-15. Kaplan K. The Proliferation and Problem of the Sparkles Icon. Nielsen Norman Group, 20 сентября 2024. [nngroup.com/articles/ai-sparkles-icon-problem](https://www.nngroup.com/articles/ai-sparkles-icon-problem/)
-16. Electronic Frontier Foundation. Victory! California Requires Transparency for AI Police Reports (закон SB 524). Октябрь 2025. [eff.org — о законе SB 524](https://www.eff.org/deeplinks/2025/10/victory-california-requires-transparency-ai-police-reports)
-17. W3C. Understanding Success Criterion 3.1.2: Language of Parts (WCAG 2.2). [w3.org/WAI/WCAG22/Understanding/language-of-parts](https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts)
-18. Гражданский кодекс Российской Федерации, часть первая: статья 151 (моральный вред) и статья 152, пункты 1 и 11 (честь, достоинство и деловая репутация). [статья 151](https://zakonrf.info/gk/151/) · [статья 152](https://zakonrf.info/gk/152/)
-19. Европейский парламент. Резолюция от 16 февраля 2017 года с рекомендациями Комиссии о нормах гражданского права о робототехнике, 2015/2103(INL) — по сводке Законодательной обсерватории парламента. [oeil.europarl.europa.eu — сводка резолюции](https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1477231)
-20. Open Letter to the European Commission: Artificial Intelligence and Robotics. 2018. [robotics-openletter.eu](https://www.robotics-openletter.eu/)
-21. Ohio House Bill 469, 136-я Генеральная ассамблея штата Огайо: текст и разбор Комиссии законодательной службы от 17 октября 2025 года. [legislature.ohio.gov/legislation/136/hb469](https://www.legislature.ohio.gov/legislation/136/hb469)
-22. U.S. Copyright Office. Письмо о регистрации комикса Zarya of the Dawn (№ VAu001480196). 21 февраля 2023. [copyright.gov/docs/zarya-of-the-dawn.pdf](https://www.copyright.gov/docs/zarya-of-the-dawn.pdf)
-23. ICMJE. Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals — раздел об использовании ИИ авторами. [icmje.org — AI use by authors](https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html)
-24. Капустин И. Реестр протопонятий с карантином референта. Версия 0.1. Zenodo, 2026. [doi.org/10.5281/zenodo.22084328](https://doi.org/10.5281/zenodo.22084328)
-25. Greimas A. J. Sémantique structurale. Paris, 1966 — по статье «Isotopie, linguistique» энциклопедии Universalis. [universalis.fr/encyclopedie/isotopie-linguistique](https://www.universalis.fr/encyclopedie/isotopie-linguistique/)
-
 <!-- index -->
 
 ---
@@ -279,6 +262,44 @@
   Как ИИ и человеку разглядеть смысл слова в тумане взаимодействия.
   - Спецификация: **[Запутанное слово: карта для исследователей](../the-entangled-word/zaputannoe-slovo.ru.md)**
 
-<sub>Этот указатель не входит в текст главы.</sub>
+<sub>Этот указатель не входит в текст главы. Источники главы — ниже.</sub>
+
+---
+
+<!-- /index -->
+
+## Источники
+
+Ссылки проверены 14 декабря 2026 года.
+
+1. Капустин И. ИИ и слова-изотопы: когда языку не хватает слов. Эссе, версия 1.0. Zenodo, 2026. [doi.org/10.5281/zenodo.25202559](https://doi.org/10.5281/zenodo.25202559)
+2. Urea Breath Test. StatPearls, обновлено 23 февраля 2024 года — о дыхательном тесте с мочевиной, меченной углеродом-13. [statpearls.com/point-of-care/30802](https://www.statpearls.com/point-of-care/30802)
+3. Anthropic. Claude Opus 4 and 4.1 can now end a rare subset of conversations. 15 августа 2025. [anthropic.com/research/end-subset-conversations](https://www.anthropic.com/research/end-subset-conversations)
+4. OpenAI. Memory and new controls for ChatGPT. 13 февраля 2024 года, с позднейшими дополнениями — о памяти, которая переходит из разговора в разговор. [openai.com/index/memory-and-new-controls-for-chatgpt](https://openai.com/index/memory-and-new-controls-for-chatgpt/)
+5. Germanium. Scientific American, 1886 — о германии, который Клеменс Винклер открыл в начале 1886 года, и о его совпадении с «экасилицием», свойства которого Менделеев предсказал в 1871 году. [scientificamerican.com/article/germanium](https://www.scientificamerican.com/article/germanium/)
+6. Kim E. M., Garg A., Peng K., Garg N. Correlated Errors in Large Language Models. ICML 2025, PMLR 267: 30038–30066. [proceedings.mlr.press/v267/kim25e.html](https://proceedings.mlr.press/v267/kim25e.html)
+7. Lindsey J. (Anthropic). Emergent Introspective Awareness in Large Language Models. Transformer Circuits Thread, 29 октября 2025. [transformer-circuits.pub/2025/introspection](https://transformer-circuits.pub/2025/introspection/index.html)
+8. IPCC, 2013. Технический доклад Рабочей группы I, рамка TS.1 «Treatment of Uncertainty» (учебная копия фрагмента). [sites.pitt.edu — фрагмент](https://sites.pitt.edu/~jdnorton/teaching/2682_confirmation/2017/slides/IPCC2014%20Uncertainty%20Fragment.pdf)
+9. Mastrandrea M. D. и др. Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on Consistent Treatment of Uncertainties. IPCC, 2010. [ipcc.ch — uncertainty guidance note](https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf)
+10. Farquhar S., Kossen J., Kuhn L., Gal Y. Detecting hallucinations in large language models using semantic entropy. Nature, 2024, 630: 625–630. [doi.org/10.1038/s41586-024-07421-0](https://doi.org/10.1038/s41586-024-07421-0)
+11. Google Design. All That Sparkles Is AI — о том, как «искра» стала знаком ИИ в продуктах Google. [design.google/library/ai-sparkle-icon-research-pozos-schmidt](https://design.google/library/ai-sparkle-icon-research-pozos-schmidt)
+12. IBM Research. AI is changing how we work — is it time to change how we credit AI’s involvement? 13 мая 2025 — об AI Attribution Toolkit. [research.ibm.com/blog/AI-attribution-toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit)
+13. Anthropic. How Claude’s text watermark works. 14 августа 2026. [anthropic.com/news/claude-text-watermark](https://www.anthropic.com/news/claude-text-watermark)
+14. Регламент (ЕС) 2024/1689 об искусственном интеллекте, статья 50 — по тексту на сайте службы поддержки Европейской комиссии. [ai-act-service-desk.ec.europa.eu — Article 50](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50)
+15. Kaplan K. The Proliferation and Problem of the Sparkles Icon. Nielsen Norman Group, 20 сентября 2024. [nngroup.com/articles/ai-sparkles-icon-problem](https://www.nngroup.com/articles/ai-sparkles-icon-problem/)
+16. Electronic Frontier Foundation. Victory! California Requires Transparency for AI Police Reports (закон SB 524). Октябрь 2025. [eff.org — о законе SB 524](https://www.eff.org/deeplinks/2025/10/victory-california-requires-transparency-ai-police-reports)
+17. W3C. Understanding Success Criterion 3.1.2: Language of Parts (WCAG 2.2). [w3.org/WAI/WCAG22/Understanding/language-of-parts](https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts)
+18. Гражданский кодекс Российской Федерации, часть первая: статья 151 (моральный вред) и статья 152, пункты 1 и 11 (честь, достоинство и деловая репутация). [статья 151](https://zakonrf.info/gk/151/) · [статья 152](https://zakonrf.info/gk/152/)
+19. Европейский парламент. Резолюция от 16 февраля 2017 года с рекомендациями Комиссии о нормах гражданского права о робототехнике, 2015/2103(INL) — по сводке Законодательной обсерватории парламента. [oeil.europarl.europa.eu — сводка резолюции](https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1477231)
+20. Open Letter to the European Commission: Artificial Intelligence and Robotics. 2018. [robotics-openletter.eu](https://www.robotics-openletter.eu/)
+21. Ohio House Bill 469, 136-я Генеральная ассамблея штата Огайо: текст и разбор Комиссии законодательной службы от 17 октября 2025 года. [legislature.ohio.gov/legislation/136/hb469](https://www.legislature.ohio.gov/legislation/136/hb469)
+22. U.S. Copyright Office. Письмо о регистрации комикса Zarya of the Dawn (№ VAu001480196). 21 февраля 2023. [copyright.gov/docs/zarya-of-the-dawn.pdf](https://www.copyright.gov/docs/zarya-of-the-dawn.pdf)
+23. ICMJE. Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals — раздел об использовании ИИ авторами. [icmje.org — AI use by authors](https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html)
+24. Капустин И. Реестр протопонятий с карантином референта. Версия 0.1. Zenodo, 2026. [doi.org/10.5281/zenodo.22084328](https://doi.org/10.5281/zenodo.22084328)
+25. Greimas A. J. Sémantique structurale. Paris, 1966 — по статье «Isotopie, linguistique» энциклопедии Universalis. [universalis.fr/encyclopedie/isotopie-linguistique](https://www.universalis.fr/encyclopedie/isotopie-linguistique/)
+
+<!-- index -->
+
+[все главы ↑](#chapters)
 
 <!-- /index -->

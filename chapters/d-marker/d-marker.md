@@ -1,6 +1,19 @@
 <!-- index -->
 
-[The Bush Book](../../README.md) · [all chapters ↓](#chapters) · [Русский](ts-metka.ru.md)
+<table><tr><td>
+<b>All chapters of The Bush Book</b> · <a href="../../README.md">about the book</a> · <a href="ts-metka.ru.md">Русский</a><br>
+<a href="../the-ai-daisy/the-ai-daisy.md">The AI Daisy: Loves Me? Loves Me Not?</a><br>
+<a href="../01-snakes-tongue/the-snakes-tongue.md">The Snake’s Tongue</a><br>
+<a href="../second-generation-of-ai/the-second-generation-of-ai.md">The Second Generation of AI</a><br>
+<a href="../how-will-we-know-second-generation-ai/how-will-we-know-second-generation-ai.md">How Will We Know Second-Generation AI?</a><br>
+<a href="../billions-in-the-shadow/billions-in-the-shadow.md">Billions in the Shadow, or Time Is Money?</a><br>
+<a href="../is-agi-really-general/is-agi-really-general.md">Is AGI Really General?</a><br>
+<a href="../an-ocean-of-ai-advice/an-ocean-of-ai-advice.md">An Ocean of AI Advice</a><br>
+<a href="../ai-and-isotope-words/ai-and-isotope-words.md">AI and Isotope Words: When Language Runs Out of Words</a><br>
+&nbsp;&nbsp;Specification: <b>The d-Marker and the Hybrid Text Passport</b> ← you are here<br>
+<a href="../the-illusion-of-ai-understanding/the-illusion-of-ai-understanding.md">The Illusion of AI Understanding</a><br>
+<a href="#chapters">about each chapter, and the specifications ↓</a>
+</td></tr></table>
 
 <!-- /index -->
 
@@ -215,36 +228,6 @@ Before release, it is worth checking a text with markers against seven questions
 - What to call the phenomenon itself. “Isotope word” is an image, not a term: in linguistics, “isotopy” is already taken — it names the repetition of a meaning that makes a text coherent [25]. Other names have been proposed, such as “inotope”, from the Russian ино-, “other”; practice will decide which one takes root.
 - Whether the marker helps to express a thought and to understand it more precisely. Practice will show: authors and readers will try it themselves.
 
-## Sources
-
-Links checked on 14 December 2026.
-
-1. Kapustin I. AI and Isotope Words: When Language Runs Out of Words. Essay, version 1.0. Zenodo, 2026. [doi.org/10.5281/zenodo.25202559](https://doi.org/10.5281/zenodo.25202559)
-2. Urea Breath Test. StatPearls, updated 23 February 2024 — on the breath test with urea labeled with carbon-13. [statpearls.com/point-of-care/30802](https://www.statpearls.com/point-of-care/30802)
-3. Anthropic. Claude Opus 4 and 4.1 can now end a rare subset of conversations. 15 August 2025. [anthropic.com/research/end-subset-conversations](https://www.anthropic.com/research/end-subset-conversations)
-4. OpenAI. Memory and new controls for ChatGPT. 13 February 2024, with later updates — on memory that carries over from one conversation to the next. [openai.com/index/memory-and-new-controls-for-chatgpt](https://openai.com/index/memory-and-new-controls-for-chatgpt/)
-5. Germanium. Scientific American, 1886 — on germanium, discovered by Clemens Winkler in early 1886, and its match with the “eka-silicon” whose properties Mendeleev had predicted in 1871. [scientificamerican.com/article/germanium](https://www.scientificamerican.com/article/germanium/)
-6. Kim E. M., Garg A., Peng K., Garg N. Correlated Errors in Large Language Models. ICML 2025, PMLR 267: 30038–30066. [proceedings.mlr.press/v267/kim25e.html](https://proceedings.mlr.press/v267/kim25e.html)
-7. Lindsey J. (Anthropic). Emergent Introspective Awareness in Large Language Models. Transformer Circuits Thread, 29 October 2025. [transformer-circuits.pub/2025/introspection](https://transformer-circuits.pub/2025/introspection/index.html)
-8. IPCC, 2013. Technical Summary of Working Group I, Box TS.1 “Treatment of Uncertainty” (a teaching copy of the excerpt). [sites.pitt.edu — excerpt](https://sites.pitt.edu/~jdnorton/teaching/2682_confirmation/2017/slides/IPCC2014%20Uncertainty%20Fragment.pdf)
-9. Mastrandrea M. D., et al. Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on Consistent Treatment of Uncertainties. IPCC, 2010. [ipcc.ch — uncertainty guidance note](https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf)
-10. Farquhar S., Kossen J., Kuhn L., Gal Y. Detecting hallucinations in large language models using semantic entropy. Nature, 2024, 630: 625–630. [doi.org/10.1038/s41586-024-07421-0](https://doi.org/10.1038/s41586-024-07421-0)
-11. Google Design. All That Sparkles Is AI — on how the “sparkle” became the sign of AI in Google products. [design.google/library/ai-sparkle-icon-research-pozos-schmidt](https://design.google/library/ai-sparkle-icon-research-pozos-schmidt)
-12. IBM Research. AI is changing how we work — is it time to change how we credit AI’s involvement? 13 May 2025 — on the AI Attribution Toolkit. [research.ibm.com/blog/AI-attribution-toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit)
-13. Anthropic. How Claude’s text watermark works. 14 August 2026. [anthropic.com/news/claude-text-watermark](https://www.anthropic.com/news/claude-text-watermark)
-14. Regulation (EU) 2024/1689 on artificial intelligence, Article 50 — text on the European Commission’s AI Act Service Desk website. [ai-act-service-desk.ec.europa.eu — Article 50](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50)
-15. Kaplan K. The Proliferation and Problem of the Sparkles Icon. Nielsen Norman Group, 20 September 2024. [nngroup.com/articles/ai-sparkles-icon-problem](https://www.nngroup.com/articles/ai-sparkles-icon-problem/)
-16. Electronic Frontier Foundation. Victory! California Requires Transparency for AI Police Reports (law SB 524). October 2025. [eff.org — on SB 524](https://www.eff.org/deeplinks/2025/10/victory-california-requires-transparency-ai-police-reports)
-17. W3C. Understanding Success Criterion 3.1.2: Language of Parts (WCAG 2.2). [w3.org/WAI/WCAG22/Understanding/language-of-parts](https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts)
-18. Civil Code of the Russian Federation, Part One: Article 151 (moral harm) and Article 152, clauses 1 and 11 (honor, dignity and business reputation). In Russian. [Article 151](https://zakonrf.info/gk/151/) · [Article 152](https://zakonrf.info/gk/152/)
-19. European Parliament. Resolution of 16 February 2017 with recommendations to the Commission on Civil Law Rules on Robotics, 2015/2103(INL) — as summarized by the Parliament’s Legislative Observatory. [oeil.europarl.europa.eu — summary of the resolution](https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1477231)
-20. Open Letter to the European Commission: Artificial Intelligence and Robotics. 2018. [robotics-openletter.eu](https://www.robotics-openletter.eu/)
-21. Ohio House Bill 469, 136th General Assembly: bill text and the Legislative Service Commission analysis of 17 October 2025. [legislature.ohio.gov/legislation/136/hb469](https://www.legislature.ohio.gov/legislation/136/hb469)
-22. U.S. Copyright Office. Letter on the registration of the comic Zarya of the Dawn (No. VAu001480196). 21 February 2023. [copyright.gov/docs/zarya-of-the-dawn.pdf](https://www.copyright.gov/docs/zarya-of-the-dawn.pdf)
-23. ICMJE. Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals — section on the use of AI by authors. [icmje.org — AI use by authors](https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html)
-24. Kapustin I. A Registry of Proto-Concepts with Referent Quarantine. Version 0.1. Zenodo, 2026. [doi.org/10.5281/zenodo.22084328](https://doi.org/10.5281/zenodo.22084328)
-25. Greimas A. J. Sémantique structurale. Paris, 1966 — as presented in the entry “Isotopie, linguistique” of Encyclopædia Universalis (in French). [universalis.fr/encyclopedie/isotopie-linguistique](https://www.universalis.fr/encyclopedie/isotopie-linguistique/)
-
 <!-- index -->
 
 ---
@@ -279,6 +262,44 @@ The book grows like a bush and has no main trunk: from any chapter you can go st
   How AI and humans can make out the meaning of a word in the fog of their interaction.
   - Specification: **[The Entangled Word: A Map for Researchers](../the-entangled-word/the-entangled-word.md)**
 
-<sub>This index is not part of the text of the chapter.</sub>
+<sub>This index is not part of the text of the chapter. The sources of the chapter are below.</sub>
+
+---
+
+<!-- /index -->
+
+## Sources
+
+Links checked on 14 December 2026.
+
+1. Kapustin I. AI and Isotope Words: When Language Runs Out of Words. Essay, version 1.0. Zenodo, 2026. [doi.org/10.5281/zenodo.25202559](https://doi.org/10.5281/zenodo.25202559)
+2. Urea Breath Test. StatPearls, updated 23 February 2024 — on the breath test with urea labeled with carbon-13. [statpearls.com/point-of-care/30802](https://www.statpearls.com/point-of-care/30802)
+3. Anthropic. Claude Opus 4 and 4.1 can now end a rare subset of conversations. 15 August 2025. [anthropic.com/research/end-subset-conversations](https://www.anthropic.com/research/end-subset-conversations)
+4. OpenAI. Memory and new controls for ChatGPT. 13 February 2024, with later updates — on memory that carries over from one conversation to the next. [openai.com/index/memory-and-new-controls-for-chatgpt](https://openai.com/index/memory-and-new-controls-for-chatgpt/)
+5. Germanium. Scientific American, 1886 — on germanium, discovered by Clemens Winkler in early 1886, and its match with the “eka-silicon” whose properties Mendeleev had predicted in 1871. [scientificamerican.com/article/germanium](https://www.scientificamerican.com/article/germanium/)
+6. Kim E. M., Garg A., Peng K., Garg N. Correlated Errors in Large Language Models. ICML 2025, PMLR 267: 30038–30066. [proceedings.mlr.press/v267/kim25e.html](https://proceedings.mlr.press/v267/kim25e.html)
+7. Lindsey J. (Anthropic). Emergent Introspective Awareness in Large Language Models. Transformer Circuits Thread, 29 October 2025. [transformer-circuits.pub/2025/introspection](https://transformer-circuits.pub/2025/introspection/index.html)
+8. IPCC, 2013. Technical Summary of Working Group I, Box TS.1 “Treatment of Uncertainty” (a teaching copy of the excerpt). [sites.pitt.edu — excerpt](https://sites.pitt.edu/~jdnorton/teaching/2682_confirmation/2017/slides/IPCC2014%20Uncertainty%20Fragment.pdf)
+9. Mastrandrea M. D., et al. Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on Consistent Treatment of Uncertainties. IPCC, 2010. [ipcc.ch — uncertainty guidance note](https://www.ipcc.ch/site/assets/uploads/2018/05/uncertainty-guidance-note.pdf)
+10. Farquhar S., Kossen J., Kuhn L., Gal Y. Detecting hallucinations in large language models using semantic entropy. Nature, 2024, 630: 625–630. [doi.org/10.1038/s41586-024-07421-0](https://doi.org/10.1038/s41586-024-07421-0)
+11. Google Design. All That Sparkles Is AI — on how the “sparkle” became the sign of AI in Google products. [design.google/library/ai-sparkle-icon-research-pozos-schmidt](https://design.google/library/ai-sparkle-icon-research-pozos-schmidt)
+12. IBM Research. AI is changing how we work — is it time to change how we credit AI’s involvement? 13 May 2025 — on the AI Attribution Toolkit. [research.ibm.com/blog/AI-attribution-toolkit](https://www.research.ibm.com/blog/AI-attribution-toolkit)
+13. Anthropic. How Claude’s text watermark works. 14 August 2026. [anthropic.com/news/claude-text-watermark](https://www.anthropic.com/news/claude-text-watermark)
+14. Regulation (EU) 2024/1689 on artificial intelligence, Article 50 — text on the European Commission’s AI Act Service Desk website. [ai-act-service-desk.ec.europa.eu — Article 50](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50)
+15. Kaplan K. The Proliferation and Problem of the Sparkles Icon. Nielsen Norman Group, 20 September 2024. [nngroup.com/articles/ai-sparkles-icon-problem](https://www.nngroup.com/articles/ai-sparkles-icon-problem/)
+16. Electronic Frontier Foundation. Victory! California Requires Transparency for AI Police Reports (law SB 524). October 2025. [eff.org — on SB 524](https://www.eff.org/deeplinks/2025/10/victory-california-requires-transparency-ai-police-reports)
+17. W3C. Understanding Success Criterion 3.1.2: Language of Parts (WCAG 2.2). [w3.org/WAI/WCAG22/Understanding/language-of-parts](https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts)
+18. Civil Code of the Russian Federation, Part One: Article 151 (moral harm) and Article 152, clauses 1 and 11 (honor, dignity and business reputation). In Russian. [Article 151](https://zakonrf.info/gk/151/) · [Article 152](https://zakonrf.info/gk/152/)
+19. European Parliament. Resolution of 16 February 2017 with recommendations to the Commission on Civil Law Rules on Robotics, 2015/2103(INL) — as summarized by the Parliament’s Legislative Observatory. [oeil.europarl.europa.eu — summary of the resolution](https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1477231)
+20. Open Letter to the European Commission: Artificial Intelligence and Robotics. 2018. [robotics-openletter.eu](https://www.robotics-openletter.eu/)
+21. Ohio House Bill 469, 136th General Assembly: bill text and the Legislative Service Commission analysis of 17 October 2025. [legislature.ohio.gov/legislation/136/hb469](https://www.legislature.ohio.gov/legislation/136/hb469)
+22. U.S. Copyright Office. Letter on the registration of the comic Zarya of the Dawn (No. VAu001480196). 21 February 2023. [copyright.gov/docs/zarya-of-the-dawn.pdf](https://www.copyright.gov/docs/zarya-of-the-dawn.pdf)
+23. ICMJE. Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals — section on the use of AI by authors. [icmje.org — AI use by authors](https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html)
+24. Kapustin I. A Registry of Proto-Concepts with Referent Quarantine. Version 0.1. Zenodo, 2026. [doi.org/10.5281/zenodo.22084328](https://doi.org/10.5281/zenodo.22084328)
+25. Greimas A. J. Sémantique structurale. Paris, 1966 — as presented in the entry “Isotopie, linguistique” of Encyclopædia Universalis (in French). [universalis.fr/encyclopedie/isotopie-linguistique](https://www.universalis.fr/encyclopedie/isotopie-linguistique/)
+
+<!-- index -->
+
+[all chapters ↑](#chapters)
 
 <!-- /index -->

@@ -1,6 +1,19 @@
 <!-- index -->
 
-[The Bush Book](../../README.md) · [all chapters ↓](#chapters) · [Русский](obshchestvo-polzovateley-ii.ru.md)
+<table><tr><td>
+<b>All chapters of The Bush Book</b> · <a href="../../README.md">about the book</a> · <a href="obshchestvo-polzovateley-ii.ru.md">Русский</a><br>
+<a href="../the-ai-daisy/the-ai-daisy.md">The AI Daisy: Loves Me? Loves Me Not?</a><br>
+<a href="../01-snakes-tongue/the-snakes-tongue.md">The Snake’s Tongue</a><br>
+<a href="../second-generation-of-ai/the-second-generation-of-ai.md">The Second Generation of AI</a><br>
+<a href="../how-will-we-know-second-generation-ai/how-will-we-know-second-generation-ai.md">How Will We Know Second-Generation AI?</a><br>
+<a href="../billions-in-the-shadow/billions-in-the-shadow.md">Billions in the Shadow, or Time Is Money?</a><br>
+&nbsp;&nbsp;Specification: <b>The AI Users’ Society and the Lesson Bank</b> ← you are here<br>
+<a href="../is-agi-really-general/is-agi-really-general.md">Is AGI Really General?</a><br>
+<a href="../an-ocean-of-ai-advice/an-ocean-of-ai-advice.md">An Ocean of AI Advice</a><br>
+<a href="../ai-and-isotope-words/ai-and-isotope-words.md">AI and Isotope Words: When Language Runs Out of Words</a><br>
+<a href="../the-illusion-of-ai-understanding/the-illusion-of-ai-understanding.md">The Illusion of AI Understanding</a><br>
+<a href="#chapters">about each chapter, and the specifications ↓</a>
+</td></tr></table>
 
 <!-- /index -->
 
@@ -234,30 +247,6 @@ The first edition (v0.1) separated the engineering part from the essay. Reviews 
 
 Edition v1.1 is aligned with the consolidated essay. The sections are arranged in the order “count, recognition, rules,” and the count has become a separate duty of the bank (PS-12). From the specifications that Claude and Mistral wrote from the AI’s point of view, four rules were taken — half a lesson is not passed off as a whole one (PS-08); the outcome is asked about by someone other than the one who gave the advice (PS-09); recognition by number in the model card (PS-13); testing on held-out lessons (PS-50) — and the receipt form for items in which one side takes on an obligation toward another: what is promised, how to check it, what is not promised (PS-04, PS-13, PS-24, PS-33, PS-34, PS-48, PS-50). Also added: circumstances as part of a lesson, the permission of every maker whose answers are in the record, the distinction between patronage of the organization and backing of an author, and the definition of the release count sheet. In November 2026, before publication, the following were added: the lessons of earlier collections (Section 14), the late outcome in the list of PS-49, and two open questions — on instructions for AI and on protecting the donor; Section 14 also took in the experience of paying for outcomes. At the same time PS-26 (what the bank may return to) and PS-27 (the bank’s own tools) were clarified. After an outside review of the essay, two more open questions were added: whether independent collection of outcomes is more honest, and what measure to use when comparing models on held-out lessons.
 
-## Sources and related works
-
-Sources were checked on November 7–11, 2026. None of them is a norm of this specification.
-
-1. Kapustin I. “Billions in the Shadow, or Time Is Money?” Essay. 2026 — the companion essay to this specification (DOI [10.5281/zenodo.24155817](https://doi.org/10.5281/zenodo.24155817)).
-2. Waring M. If Women Counted: A New Feminist Economics. 1988 — unpaid household work outside the UN System of National Accounts. On the book’s influence and the appearance of satellite accounts for such work: Saunders C., Dalziel P. Twenty-Five Years of Counting for Nothing: Waring’s Critique of National Accounts. Feminist Economics, 23(2), 2017, 200–218.
-3. Kapustin I. “Conditions of Admission and Participation for People Testing and Raising AI Models” (SPEC-ADMISSION) v0.1. 2026. DOI [10.5281/zenodo.22924859](https://doi.org/10.5281/zenodo.22924859).
-4. Kapustin I. “The Map of a Step” v0.1. 2026. DOI [10.5281/zenodo.23856698](https://doi.org/10.5281/zenodo.23856698).
-5. EU General Data Protection Regulation (GDPR), Art. 20 — the right to data portability.
-6. Creative Commons Attribution 4.0 International, Sec. 2(b)(2) — patent and trademark rights are not licensed under the license.
-7. Titmuss R. The Gift Relationship: From Human Blood to Social Policy. 1970 — blood given freely and blood given for pay.
-8. Anthropic. Consumer Terms of Service (effective October 8, 2025): training on the user’s materials unless the user has switched this setting off; assignment to the user of rights in the AI’s answers; a ban on using the service to develop or train competing models. Similar terms appear in the OpenAI Terms of Use.
-9. Bayh–Dole Act, United States, 1980.
-10. Stanford Office of Technology Licensing. OTL’s Process — the inventors’ share is about one third of the income distributed.
-11. Unreal Engine license terms (Epic Games): 5% of revenue after the first million dollars.
-12. UNIDROIT. Principles of International Commercial Contracts (2016), Arts. 6.2.2–6.2.3 — renegotiation of a contract upon a fundamental change of circumstances (hardship).
-13. Crom R., Sullivan J. Effects of Changes in Vertical Coordination on Pork Production and Prices. Agricultural Economic Report, USDA ERS, 1975 (RePEc: ags/uerser/307546) — long contracts alone do not damp the cycle.
-14. National Labor Relations Act (Wagner Act), United States, 1935, Sec. 8(a)(2) — the ban on employer-dominated unions.
-15. Encyclopaedia Britannica: Ernest Amory Codman — the “end result idea,” his own hospital (1911–1918), the hospital standardization committee, the bone sarcoma registry; Mallon W. J. Ernest Amory Codman: The End Result of a Life in Medicine. W. B. Saunders, 2000.
-16. NASA. Aviation Safety Reporting System: CALLBACK No. 555, April 2026 — fifty years of the system and its four principles; Hooey B. NASA ASRS 1976–2021. NASA Ames, 2021 — more than 1.8 million reports; FAA Advisory Circular 00-46F and 14 CFR 91.25 — protection of the reporter, the receipt and de-identification; AOPA Flight Training, September 2018 — the regulator’s 1975 program with no reports in six months.
-17. GAO. NASA: Better Mechanisms Needed for Sharing Lessons Learned. GAO-02-195, 2002; NASA Office of Inspector General. Review of NASA’s Lessons Learned Information System. IG-12-012, 2012.
-18. Rolls-Royce. Rolls-Royce celebrates 50th anniversary of Power-by-the-Hour. October 30, 2012 — since 1962, engine service for a fixed cost per flying hour; under the CorporateCare program (from 2002), in-flight engine health monitoring through onboard sensors.
-19. Zendesk. Zendesk First in CX Industry to offer Outcome-Based Pricing for AI Agents. August 28, 2024 — payment only for requests the AI agent resolves on its own; Intercom. Fin AI Agent outcomes (help article) — $0.99 per outcome; a “resolution” is also counted when the customer leaves the conversation without asking for more help.
-
 <!-- index -->
 
 ---
@@ -292,6 +281,38 @@ The book grows like a bush and has no main trunk: from any chapter you can go st
   How AI and humans can make out the meaning of a word in the fog of their interaction.
   - Specification: **[The Entangled Word: A Map for Researchers](../the-entangled-word/the-entangled-word.md)**
 
-<sub>This index is not part of the text of the chapter.</sub>
+<sub>This index is not part of the text of the chapter. The sources of the chapter are below.</sub>
+
+---
+
+<!-- /index -->
+
+## Sources and related works
+
+Sources were checked on November 7–11, 2026. None of them is a norm of this specification.
+
+1. Kapustin I. “Billions in the Shadow, or Time Is Money?” Essay. 2026 — the companion essay to this specification (DOI [10.5281/zenodo.24155817](https://doi.org/10.5281/zenodo.24155817)).
+2. Waring M. If Women Counted: A New Feminist Economics. 1988 — unpaid household work outside the UN System of National Accounts. On the book’s influence and the appearance of satellite accounts for such work: Saunders C., Dalziel P. Twenty-Five Years of Counting for Nothing: Waring’s Critique of National Accounts. Feminist Economics, 23(2), 2017, 200–218.
+3. Kapustin I. “Conditions of Admission and Participation for People Testing and Raising AI Models” (SPEC-ADMISSION) v0.1. 2026. DOI [10.5281/zenodo.22924859](https://doi.org/10.5281/zenodo.22924859).
+4. Kapustin I. “The Map of a Step” v0.1. 2026. DOI [10.5281/zenodo.23856698](https://doi.org/10.5281/zenodo.23856698).
+5. EU General Data Protection Regulation (GDPR), Art. 20 — the right to data portability.
+6. Creative Commons Attribution 4.0 International, Sec. 2(b)(2) — patent and trademark rights are not licensed under the license.
+7. Titmuss R. The Gift Relationship: From Human Blood to Social Policy. 1970 — blood given freely and blood given for pay.
+8. Anthropic. Consumer Terms of Service (effective October 8, 2025): training on the user’s materials unless the user has switched this setting off; assignment to the user of rights in the AI’s answers; a ban on using the service to develop or train competing models. Similar terms appear in the OpenAI Terms of Use.
+9. Bayh–Dole Act, United States, 1980.
+10. Stanford Office of Technology Licensing. OTL’s Process — the inventors’ share is about one third of the income distributed.
+11. Unreal Engine license terms (Epic Games): 5% of revenue after the first million dollars.
+12. UNIDROIT. Principles of International Commercial Contracts (2016), Arts. 6.2.2–6.2.3 — renegotiation of a contract upon a fundamental change of circumstances (hardship).
+13. Crom R., Sullivan J. Effects of Changes in Vertical Coordination on Pork Production and Prices. Agricultural Economic Report, USDA ERS, 1975 (RePEc: ags/uerser/307546) — long contracts alone do not damp the cycle.
+14. National Labor Relations Act (Wagner Act), United States, 1935, Sec. 8(a)(2) — the ban on employer-dominated unions.
+15. Encyclopaedia Britannica: Ernest Amory Codman — the “end result idea,” his own hospital (1911–1918), the hospital standardization committee, the bone sarcoma registry; Mallon W. J. Ernest Amory Codman: The End Result of a Life in Medicine. W. B. Saunders, 2000.
+16. NASA. Aviation Safety Reporting System: CALLBACK No. 555, April 2026 — fifty years of the system and its four principles; Hooey B. NASA ASRS 1976–2021. NASA Ames, 2021 — more than 1.8 million reports; FAA Advisory Circular 00-46F and 14 CFR 91.25 — protection of the reporter, the receipt and de-identification; AOPA Flight Training, September 2018 — the regulator’s 1975 program with no reports in six months.
+17. GAO. NASA: Better Mechanisms Needed for Sharing Lessons Learned. GAO-02-195, 2002; NASA Office of Inspector General. Review of NASA’s Lessons Learned Information System. IG-12-012, 2012.
+18. Rolls-Royce. Rolls-Royce celebrates 50th anniversary of Power-by-the-Hour. October 30, 2012 — since 1962, engine service for a fixed cost per flying hour; under the CorporateCare program (from 2002), in-flight engine health monitoring through onboard sensors.
+19. Zendesk. Zendesk First in CX Industry to offer Outcome-Based Pricing for AI Agents. August 28, 2024 — payment only for requests the AI agent resolves on its own; Intercom. Fin AI Agent outcomes (help article) — $0.99 per outcome; a “resolution” is also counted when the customer leaves the conversation without asking for more help.
+
+<!-- index -->
+
+[all chapters ↑](#chapters)
 
 <!-- /index -->

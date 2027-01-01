@@ -1,6 +1,18 @@
 <!-- index -->
 
-[The Bush Book](../../README.md) · [all chapters ↓](#chapters) · [Русский](okean-sovetov-ii.ru.md)
+<table><tr><td>
+<b>All chapters of The Bush Book</b> · <a href="../../README.md">about the book</a> · <a href="okean-sovetov-ii.ru.md">Русский</a><br>
+<a href="../the-ai-daisy/the-ai-daisy.md">The AI Daisy: Loves Me? Loves Me Not?</a><br>
+<a href="../01-snakes-tongue/the-snakes-tongue.md">The Snake’s Tongue</a><br>
+<a href="../second-generation-of-ai/the-second-generation-of-ai.md">The Second Generation of AI</a><br>
+<a href="../how-will-we-know-second-generation-ai/how-will-we-know-second-generation-ai.md">How Will We Know Second-Generation AI?</a><br>
+<a href="../billions-in-the-shadow/billions-in-the-shadow.md">Billions in the Shadow, or Time Is Money?</a><br>
+<a href="../is-agi-really-general/is-agi-really-general.md">Is AGI Really General?</a><br>
+<b>An Ocean of AI Advice</b> ← you are here<br>
+<a href="../ai-and-isotope-words/ai-and-isotope-words.md">AI and Isotope Words: When Language Runs Out of Words</a><br>
+<a href="../the-illusion-of-ai-understanding/the-illusion-of-ai-understanding.md">The Illusion of AI Understanding</a><br>
+<a href="#chapters">about each chapter, and the specifications ↓</a>
+</td></tr></table>
 
 <!-- /index -->
 
@@ -140,32 +152,6 @@ This essay continues our earlier work in The Bush Book ([doi.org/10.5281/zenodo.
 
 What is new here: three-step advice with a warning sign named in advance, and a correction sent to everyone who received the same advice.
 
-## Sources
-
-1. TechCrunch. ChatGPT reaches 900M weekly active users. 27 February 2026. [techcrunch.com](https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users)
-2. Bloomberg Law. OpenAI Has More Than 1 Billion Users, 2 Million Businesses. 31 July 2026. [news.bloomberglaw.com](https://news.bloomberglaw.com/artificial-intelligence/openai-has-more-than-1-billion-users-2-million-businesses)
-3. OpenAI. Introducing ChatGPT Health. 7 January 2026. [openai.com — Health](https://openai.com/index/introducing-chatgpt-health/)
-4. Luettgau L. et al. (UK AI Security Institute). People readily follow personal advice from AI but it does not improve their well-being. arXiv:2511.15352, v4, 26 August 2026. [arxiv.org/abs/2511.15352](https://arxiv.org/abs/2511.15352)
-5. Han E., Chen J., Sankararaman K. A. et al. (Meta). Reinforcement Learning from User Feedback. arXiv:2505.14946, 2025. [arxiv.org/abs/2505.14946](https://arxiv.org/abs/2505.14946)
-6. OpenAI. Introducing ChatGPT Pulse. 25 September 2025. [openai.com — Pulse](https://openai.com/index/introducing-chatgpt-pulse/); on its retirement — OpenAI Help Center, ChatGPT Pulse (accessed 4 December 2026): [help.openai.com — Pulse](https://help.openai.com/articles/12293630-chatgpt-pulse)
-7. Moffatt v. Air Canada, 2024 BCCRT 149. Civil Resolution Tribunal of British Columbia (Canada), 14 February 2024. [decisions.civilresolutionbc.ca](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do)
-8. Almond S., Mant D., Thompson M. Diagnostic safety-netting. British Journal of General Practice, 2009, 59(568): 872–874 — the doctor’s three questions, after R. Neighbour. [doi.org/10.3399/bjgp09X472971](https://doi.org/10.3399/bjgp09X472971)
-9. Dewar J. A. Assumption-Based Planning: A Tool for Reducing Avoidable Surprises. Cambridge University Press, 2002; first version: RAND, 1993. [excerpt — cambridge.org](https://assets.cambridge.org/97805218/06534/excerpt/9780521806534_excerpt.pdf)
-10. Duke A. Quit: The Power of Knowing When to Walk Away. Portfolio/Penguin, 2022; interview with the author: [coachingforleaders.com](https://coachingforleaders.com/podcast/quit-bad-stuff-faster-annie-duke/)
-11. Cheng M., Yu S., Lee C., Khadpe P., Ibrahim L., Jurafsky D. ELEPHANT: Measuring and understanding social sycophancy in LLMs. arXiv:2505.13995, v2, 29 September 2025. [arxiv.org/abs/2505.13995](https://arxiv.org/abs/2505.13995)
-12. Cheng M., Lee C., Khadpe P., Yu S., Han D., Jurafsky D. Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence. arXiv:2510.01395, 1 October 2025. [arxiv.org/abs/2510.01395](https://arxiv.org/abs/2510.01395)
-13. OpenAI Help Center. Scheduled tasks in ChatGPT (accessed 4 December 2026). [help.openai.com](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)
-14. US Code of Federal Regulations, 49 CFR § 577.7: time and manner of defect notification to owners. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/49/577.7)
-15. Dziak J. J., Nahum-Shani I. Constructing Evidence-Based Tailoring Variables for Adaptive Interventions. arXiv:2506.03054, 2025. [arxiv.org/abs/2506.03054](https://arxiv.org/abs/2506.03054)
-16. Lutz W., Rubel J. A., Schwartz B., Schilling V., Deisenhofer A.-K. Towards integrating personalized feedback research into clinical practice: Development of the Trier Treatment Navigator (TTN). Behaviour Research and Therapy, 2019, 120: 103438. [doi.org/10.1016/j.brat.2019.103438](https://doi.org/10.1016/j.brat.2019.103438)
-17. OnClarity. Answer Recall: app description (accessed 2 December 2026). [onclarity.com](https://www.onclarity.com/app-library/answer-recall)
-
----
-
-[ORCID 0009-0008-5665-9281](https://orcid.org/0009-0008-5665-9281) · license [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · ideas and edits on early drafts: Gemini, Grok, Copilot, DeepSeek, Kimi
-
-Engineering details of navigator mode are in the specification of the same name: [doi.org/10.5281/zenodo.24857640](https://doi.org/10.5281/zenodo.24857640).
-
 <!-- index -->
 
 ---
@@ -200,6 +186,40 @@ The book grows like a bush and has no main trunk: from any chapter you can go st
   How AI and humans can make out the meaning of a word in the fog of their interaction.
   - Specification: **[The Entangled Word: A Map for Researchers](../the-entangled-word/the-entangled-word.md)**
 
-<sub>This index is not part of the text of the chapter.</sub>
+<sub>This index is not part of the text of the chapter. The sources of the chapter are below.</sub>
+
+---
+
+<!-- /index -->
+
+## Sources
+
+1. TechCrunch. ChatGPT reaches 900M weekly active users. 27 February 2026. [techcrunch.com](https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users)
+2. Bloomberg Law. OpenAI Has More Than 1 Billion Users, 2 Million Businesses. 31 July 2026. [news.bloomberglaw.com](https://news.bloomberglaw.com/artificial-intelligence/openai-has-more-than-1-billion-users-2-million-businesses)
+3. OpenAI. Introducing ChatGPT Health. 7 January 2026. [openai.com — Health](https://openai.com/index/introducing-chatgpt-health/)
+4. Luettgau L. et al. (UK AI Security Institute). People readily follow personal advice from AI but it does not improve their well-being. arXiv:2511.15352, v4, 26 August 2026. [arxiv.org/abs/2511.15352](https://arxiv.org/abs/2511.15352)
+5. Han E., Chen J., Sankararaman K. A. et al. (Meta). Reinforcement Learning from User Feedback. arXiv:2505.14946, 2025. [arxiv.org/abs/2505.14946](https://arxiv.org/abs/2505.14946)
+6. OpenAI. Introducing ChatGPT Pulse. 25 September 2025. [openai.com — Pulse](https://openai.com/index/introducing-chatgpt-pulse/); on its retirement — OpenAI Help Center, ChatGPT Pulse (accessed 4 December 2026): [help.openai.com — Pulse](https://help.openai.com/articles/12293630-chatgpt-pulse)
+7. Moffatt v. Air Canada, 2024 BCCRT 149. Civil Resolution Tribunal of British Columbia (Canada), 14 February 2024. [decisions.civilresolutionbc.ca](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do)
+8. Almond S., Mant D., Thompson M. Diagnostic safety-netting. British Journal of General Practice, 2009, 59(568): 872–874 — the doctor’s three questions, after R. Neighbour. [doi.org/10.3399/bjgp09X472971](https://doi.org/10.3399/bjgp09X472971)
+9. Dewar J. A. Assumption-Based Planning: A Tool for Reducing Avoidable Surprises. Cambridge University Press, 2002; first version: RAND, 1993. [excerpt — cambridge.org](https://assets.cambridge.org/97805218/06534/excerpt/9780521806534_excerpt.pdf)
+10. Duke A. Quit: The Power of Knowing When to Walk Away. Portfolio/Penguin, 2022; interview with the author: [coachingforleaders.com](https://coachingforleaders.com/podcast/quit-bad-stuff-faster-annie-duke/)
+11. Cheng M., Yu S., Lee C., Khadpe P., Ibrahim L., Jurafsky D. ELEPHANT: Measuring and understanding social sycophancy in LLMs. arXiv:2505.13995, v2, 29 September 2025. [arxiv.org/abs/2505.13995](https://arxiv.org/abs/2505.13995)
+12. Cheng M., Lee C., Khadpe P., Yu S., Han D., Jurafsky D. Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence. arXiv:2510.01395, 1 October 2025. [arxiv.org/abs/2510.01395](https://arxiv.org/abs/2510.01395)
+13. OpenAI Help Center. Scheduled tasks in ChatGPT (accessed 4 December 2026). [help.openai.com](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)
+14. US Code of Federal Regulations, 49 CFR § 577.7: time and manner of defect notification to owners. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/49/577.7)
+15. Dziak J. J., Nahum-Shani I. Constructing Evidence-Based Tailoring Variables for Adaptive Interventions. arXiv:2506.03054, 2025. [arxiv.org/abs/2506.03054](https://arxiv.org/abs/2506.03054)
+16. Lutz W., Rubel J. A., Schwartz B., Schilling V., Deisenhofer A.-K. Towards integrating personalized feedback research into clinical practice: Development of the Trier Treatment Navigator (TTN). Behaviour Research and Therapy, 2019, 120: 103438. [doi.org/10.1016/j.brat.2019.103438](https://doi.org/10.1016/j.brat.2019.103438)
+17. OnClarity. Answer Recall: app description (accessed 2 December 2026). [onclarity.com](https://www.onclarity.com/app-library/answer-recall)
+
+---
+
+[ORCID 0009-0008-5665-9281](https://orcid.org/0009-0008-5665-9281) · license [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · ideas and edits on early drafts: Gemini, Grok, Copilot, DeepSeek, Kimi
+
+Engineering details of navigator mode are in the specification of the same name: [doi.org/10.5281/zenodo.24857640](https://doi.org/10.5281/zenodo.24857640).
+
+<!-- index -->
+
+[all chapters ↑](#chapters)
 
 <!-- /index -->

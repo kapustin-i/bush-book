@@ -1,6 +1,18 @@
 <!-- index -->
 
-[Книга-куст](../../README.md) · [все главы ↓](#chapters) · [English](is-agi-really-general.md)
+<table><tr><td>
+<b>Все главы «Книги-куста»</b> · <a href="../../README.md">о книге</a> · <a href="is-agi-really-general.md">English</a><br>
+<a href="../the-ai-daisy/romashka-ii.ru.md">Ромашка ИИ: любит? не любит?</a><br>
+<a href="../01-snakes-tongue/yazyk-zmei.ru.md">Язык змеи</a><br>
+<a href="../second-generation-of-ai/vtoroe-pokolenie-ii.ru.md">Второе поколение ИИ</a><br>
+<a href="../how-will-we-know-second-generation-ai/kak-uznat-vtoroe-pokolenie-ii.ru.md">Как узнать второе поколение ИИ?</a><br>
+<a href="../billions-in-the-shadow/milliardy-v-teni.ru.md">Миллиарды в тени, или Время — деньги?</a><br>
+<b>AGI — это AGI?</b> ← вы здесь<br>
+<a href="../an-ocean-of-ai-advice/okean-sovetov-ii.ru.md">Океан советов ИИ</a><br>
+<a href="../ai-and-isotope-words/ii-i-slova-izotopy.ru.md">ИИ и слова-изотопы: когда языку не хватает слов</a><br>
+<a href="../the-illusion-of-ai-understanding/illyuziya-ponimaniya-ii.ru.md">Иллюзия понимания ИИ</a><br>
+<a href="#chapters">о чём каждая глава, и спецификации ↓</a>
+</td></tr></table>
 
 <!-- /index -->
 
@@ -118,30 +130,6 @@ DOI: [10.5281/zenodo.24502733](https://doi.org/10.5281/zenodo.24502733) · гл�
 
 Экзамены он сдаст сам. Ординатуру — практику прогноза под правилом «не навреди» — ему можем дать только мы, его пользователи, и только мы скажем, прошёл ли он её. Начинать её надо сейчас. Время — не только деньги: упущенное не вернуть.
 
-## Источники
-
-1. [Hendrycks D. и ещё 32 автора. A Definition of AGI (2025) — arXiv](https://arxiv.org/abs/2510.18212)
-2. [Morris M. R. et al. Levels of AGI: Operationalizing Progress on the Path to AGI (Google DeepMind, 2023) — arXiv](https://arxiv.org/abs/2311.02462)
-3. [Cheng M., Lee C., Khadpe P., Yu S., Han D., Jurafsky D. Sycophantic AI decreases prosocial intentions and promotes dependence (Science, т. 391, 26 марта 2026 года)](https://doi.org/10.1126/science.aec8352)
-4. [Luettgau L., Cheung V., Dubois M. et al. People readily follow personal advice from AI but it does not improve their well-being (UK AI Security Institute, 2025; версия 4 — 2026) — arXiv](https://arxiv.org/abs/2511.15352)
-5. [Ouyang et al. Training language models to follow instructions with human feedback (2022) — arXiv](https://arxiv.org/abs/2203.02155)
-6. [Goodhart's law (закон Гудхарта) — Wikipedia](https://en.wikipedia.org/wiki/Goodhart%27s_law)
-7. [Hamdy F. C., Donovan J. L., Lane J. A. и др. Fifteen-Year Outcomes after Monitoring, Surgery, or Radiotherapy for Prostate Cancer (New England Journal of Medicine, 2023, т. 388, с. 1547–1558)](https://doi.org/10.1056/NEJMoa2214122)
-8. [Donovan J. L., Hamdy F. C., Lane J. A. и др. Patient-Reported Outcomes 12 Years after Localized Prostate Cancer Treatment (NEJM Evidence, 2023, т. 2)](https://doi.org/10.1056/EVIDoa2300018)
-9. [Citron D. Plan ahead with scheduled actions in the Gemini app — Google, 6 июня 2025 года](https://blog.google/products-and-platforms/products/gemini/scheduled-actions-gemini-app/)
-10. [OpenAI: «Our models now reach more than one billion active users» (31 июля 2026 года) — TechRepublic](https://www.techrepublic.com/article/news-openai-1-billion-users/)
-11. [Silver D., Sutton R. S. Welcome to the Era of Experience (2025), раздел «Rewards»](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf)
-12. [Turtel B., Franklin D., Schoenegger P. LLMs Can Teach Themselves to Better Predict the Future (2025) — arXiv](https://arxiv.org/abs/2502.05253)
-13. [AI models have likely reached parity with superforecasters on ForecastBench — Forecasting Research Institute, 16 июля 2026 года](https://forecastingresearch.substack.com/p/ai-models-have-likely-reached-parity)
-14. [И. Капустин. Закон возврата исходов: формулировка, границы, проверка. Спецификация, версия 1.0 — Zenodo](https://doi.org/10.5281/zenodo.24503618)
-15. [И. Капустин. Как узнать второе поколение ИИ? «Зелёные помидоры ИИ» — Zenodo](https://doi.org/10.5281/zenodo.23440070)
-16. [И. Капустин. Ромашка ИИ: любит? не любит? — Zenodo](https://doi.org/10.5281/zenodo.23855990)
-17. [И. Капустин. Миллиарды в тени, или Время — деньги? — Zenodo](https://doi.org/10.5281/zenodo.24155817)
-18. [Jiang Y. et al. From Verifiable Dot to Reward Chain: Harnessing Verifiable Reference-based Rewards for Reinforcement Learning of Open-ended Generation (ICLR 2026) — arXiv](https://arxiv.org/abs/2601.18533)
-19. [Mather M., Shafir E., Johnson M. K. Misremembrance of options past: Source monitoring and choice (Psychological Science, 2000, т. 11, № 2)](https://doi.org/10.1111/1467-9280.00228)
-
-Сцена с письмом брату, мысль записывать ожидание машины до исхода и предостережение о галочке «успех» выросли из варианта эссе, который по просьбе автора написал ChatGPT. Предостережения о памяти и о том, что исходы устаревают, — из рецензии Gemini. Схема — по рисунку автора. Ответы ChatGPT, Mistral и Gemini не опубликованы. Источники сверены 20–22 ноября 2026 года.
-
 <!-- index -->
 
 ---
@@ -176,6 +164,38 @@ DOI: [10.5281/zenodo.24502733](https://doi.org/10.5281/zenodo.24502733) · гл�
   Как ИИ и человеку разглядеть смысл слова в тумане взаимодействия.
   - Спецификация: **[Запутанное слово: карта для исследователей](../the-entangled-word/zaputannoe-slovo.ru.md)**
 
-<sub>Этот указатель не входит в текст главы.</sub>
+<sub>Этот указатель не входит в текст главы. Источники главы — ниже.</sub>
+
+---
+
+<!-- /index -->
+
+## Источники
+
+1. [Hendrycks D. и ещё 32 автора. A Definition of AGI (2025) — arXiv](https://arxiv.org/abs/2510.18212)
+2. [Morris M. R. et al. Levels of AGI: Operationalizing Progress on the Path to AGI (Google DeepMind, 2023) — arXiv](https://arxiv.org/abs/2311.02462)
+3. [Cheng M., Lee C., Khadpe P., Yu S., Han D., Jurafsky D. Sycophantic AI decreases prosocial intentions and promotes dependence (Science, т. 391, 26 марта 2026 года)](https://doi.org/10.1126/science.aec8352)
+4. [Luettgau L., Cheung V., Dubois M. et al. People readily follow personal advice from AI but it does not improve their well-being (UK AI Security Institute, 2025; версия 4 — 2026) — arXiv](https://arxiv.org/abs/2511.15352)
+5. [Ouyang et al. Training language models to follow instructions with human feedback (2022) — arXiv](https://arxiv.org/abs/2203.02155)
+6. [Goodhart's law (закон Гудхарта) — Wikipedia](https://en.wikipedia.org/wiki/Goodhart%27s_law)
+7. [Hamdy F. C., Donovan J. L., Lane J. A. и др. Fifteen-Year Outcomes after Monitoring, Surgery, or Radiotherapy for Prostate Cancer (New England Journal of Medicine, 2023, т. 388, с. 1547–1558)](https://doi.org/10.1056/NEJMoa2214122)
+8. [Donovan J. L., Hamdy F. C., Lane J. A. и др. Patient-Reported Outcomes 12 Years after Localized Prostate Cancer Treatment (NEJM Evidence, 2023, т. 2)](https://doi.org/10.1056/EVIDoa2300018)
+9. [Citron D. Plan ahead with scheduled actions in the Gemini app — Google, 6 июня 2025 года](https://blog.google/products-and-platforms/products/gemini/scheduled-actions-gemini-app/)
+10. [OpenAI: «Our models now reach more than one billion active users» (31 июля 2026 года) — TechRepublic](https://www.techrepublic.com/article/news-openai-1-billion-users/)
+11. [Silver D., Sutton R. S. Welcome to the Era of Experience (2025), раздел «Rewards»](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf)
+12. [Turtel B., Franklin D., Schoenegger P. LLMs Can Teach Themselves to Better Predict the Future (2025) — arXiv](https://arxiv.org/abs/2502.05253)
+13. [AI models have likely reached parity with superforecasters on ForecastBench — Forecasting Research Institute, 16 июля 2026 года](https://forecastingresearch.substack.com/p/ai-models-have-likely-reached-parity)
+14. [И. Капустин. Закон возврата исходов: формулировка, границы, проверка. Спецификация, версия 1.0 — Zenodo](https://doi.org/10.5281/zenodo.24503618)
+15. [И. Капустин. Как узнать второе поколение ИИ? «Зелёные помидоры ИИ» — Zenodo](https://doi.org/10.5281/zenodo.23440070)
+16. [И. Капустин. Ромашка ИИ: любит? не любит? — Zenodo](https://doi.org/10.5281/zenodo.23855990)
+17. [И. Капустин. Миллиарды в тени, или Время — деньги? — Zenodo](https://doi.org/10.5281/zenodo.24155817)
+18. [Jiang Y. et al. From Verifiable Dot to Reward Chain: Harnessing Verifiable Reference-based Rewards for Reinforcement Learning of Open-ended Generation (ICLR 2026) — arXiv](https://arxiv.org/abs/2601.18533)
+19. [Mather M., Shafir E., Johnson M. K. Misremembrance of options past: Source monitoring and choice (Psychological Science, 2000, т. 11, № 2)](https://doi.org/10.1111/1467-9280.00228)
+
+Сцена с письмом брату, мысль записывать ожидание машины до исхода и предостережение о галочке «успех» выросли из варианта эссе, который по просьбе автора написал ChatGPT. Предостережения о памяти и о том, что исходы устаревают, — из рецензии Gemini. Схема — по рисунку автора. Ответы ChatGPT, Mistral и Gemini не опубликованы. Источники сверены 20–22 ноября 2026 года.
+
+<!-- index -->
+
+[все главы ↑](#chapters)
 
 <!-- /index -->
