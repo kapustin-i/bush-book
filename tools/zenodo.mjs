@@ -14,7 +14,9 @@ const API = (process.env.ZENODO_BASE || 'https://zenodo.org') + '/api';
 const LIST = process.env.CHAPTERS || 'https://raw.githubusercontent.com/kapustin-i/bush-book/main/chapters.json';
 const TEXTS = 'https://github.com/kapustin-i/bush-book/blob/main/chapters/';
 const BOOK = { id: '23042947', ru: { title: 'Сама книга, её содержание' } };
-const PAUSE = Number(process.env.PAUSE ?? 900);
+const PAUSE = Number(process.env.PAUSE ?? 1100); // Zenodo просит не больше 60 запросов в минуту
+// Zenodo просит программы представляться; безымянным он отвечает отказом 403
+const NAME = 'BushBookIndex/1.0 (+https://github.com/kapustin-i/bush-book)';
 const ONLY_LOOK = process.argv.includes('--vid');
 
 // ---------- список глав ----------
@@ -90,7 +92,7 @@ async function call(method, path, body) {
     await sleep(PAUSE);
     let r;
     try {
-      r = await fetch(API + path, { method, headers: { Accept: 'application/vnd.inveniordm.v1+json', ...(body ? { 'Content-Type': 'application/json' } : {}), ...(TOKEN ? { Authorization: 'Bearer ' + TOKEN } : {}) }, body: body ? JSON.stringify(body) : undefined });
+      r = await fetch(API + path, { method, headers: { 'User-Agent': NAME, Accept: 'application/vnd.inveniordm.v1+json', ...(body ? { 'Content-Type': 'application/json' } : {}), ...(TOKEN ? { Authorization: 'Bearer ' + TOKEN } : {}) }, body: body ? JSON.stringify(body) : undefined });
     } catch (e) {
       if (method === 'GET' && n < 4) { await sleep(3000 * n); continue; }
       throw new Error('нет связи с Zenodo');
