@@ -15,6 +15,8 @@ const LIST = process.env.CHAPTERS || 'https://raw.githubusercontent.com/kapustin
 const TEXTS = 'https://github.com/kapustin-i/bush-book/blob/main/chapters/';
 const BOOK = { id: '23042947', ru: { title: 'Сама книга, её содержание' } };
 const PAUSE = Number(process.env.PAUSE ?? 1100); // Zenodo просит не больше 60 запросов в минуту
+// список файлов опубликованной записи Zenodo отдаёт только простым JSON, остальное берём в формате InvenioRDM
+const FORMATS = 'application/vnd.inveniordm.v1+json, application/json;q=0.5';
 // Zenodo просит программы представляться; безымянным он отвечает отказом 403
 const NAME = 'BushBookIndex/1.0 (+https://github.com/kapustin-i/bush-book)';
 const ONLY_LOOK = process.argv.includes('--vid');
@@ -92,7 +94,7 @@ async function call(method, path, body) {
     await sleep(PAUSE);
     let r;
     try {
-      r = await fetch(API + path, { method, headers: { 'User-Agent': NAME, Accept: 'application/vnd.inveniordm.v1+json', ...(body ? { 'Content-Type': 'application/json' } : {}), ...(TOKEN ? { Authorization: 'Bearer ' + TOKEN } : {}) }, body: body ? JSON.stringify(body) : undefined });
+      r = await fetch(API + path, { method, headers: { 'User-Agent': NAME, Accept: FORMATS, ...(body ? { 'Content-Type': 'application/json' } : {}), ...(TOKEN ? { Authorization: 'Bearer ' + TOKEN } : {}) }, body: body ? JSON.stringify(body) : undefined });
     } catch (e) {
       if (method === 'GET' && n < 4) { await sleep(3000 * n); continue; }
       throw new Error('нет связи с Zenodo');
@@ -105,21 +107,23 @@ async function call(method, path, body) {
 }
 async function get(path) {
   const r = await call('GET', path);
-  if (!r.ok) throw new Error(`Zenodo ответил ${r.status} на чтение записи`);
+  if (!r.ok) throw new Error(`Zenodo ответил ${r.status} на чтение ${path}`);
   return r.json;
 }
 const record = (id) => get(`/records/${id}`);
-const sums = async (id) => (await get(`/records/${id}/files`)).entries.map((f) => `${f.key} ${f.checksum}`).sort().join('\n');
+const sums = async (id) => Object.values((await get(`/records/${id}/files`)).entries).map((f) => `${f.key} ${f.checksum}`).sort().join('\n');
 
 async function put(w, fresh) { // одна запись: черновик, правка, сверка, публикация, сверка
   const before = await record(w.id); const filesBefore = await sums(w.id); const keep = rest(before, w.kind);
   mkdirSync('zenodo_kopii', { recursive: true });
   writeFileSync(`zenodo_kopii/${w.id}_${new Date().toISOString().replace(/[:.]/g, '-')}.json`, JSON.stringify(before, null, 2));
+  const had = (await call('GET', `/records/${w.id}/draft`)).ok; // правку открыли до нас
   const d = await call('POST', `/records/${w.id}/draft`);
   if (!d.ok) throw new Error(`не открылась правка, ответ ${d.status}`);
-  const left = difference({ ...rest(d.json, w.kind), ours: 0 }, { ...keep, ours: 0 });
-  if (left) throw new Error(`в записи уже открыта чья-то правка (${left}); я её не трогаю, посмотрите её на сайте`);
   const cancel = async (why) => { await call('DELETE', `/records/${w.id}/draft`); throw new Error(why + '; правка отменена, запись прежняя'); };
+  const left = difference({ ...rest(d.json, w.kind), ours: 0 }, { ...keep, ours: 0 });
+  if (left && had) throw new Error(`в записи уже открыта чья-то правка (${left}); я её не трогаю, посмотрите её на сайте`);
+  if (left) await cancel(`черновик не совпал с записью (${left})`);
   const metadata = { ...reduce(d.json.metadata), additional_descriptions: [...keep.metadata.additional_descriptions, ...fresh] };
   const f = d.json.files || {};
   const body = { metadata, access: d.json.access, pids: d.json.pids, custom_fields: d.json.custom_fields || {}, files: { enabled: f.enabled ?? true, ...(f.default_preview ? { default_preview: f.default_preview } : {}), ...(f.order?.length ? { order: f.order } : {}) } };
@@ -132,8 +136,13 @@ async function put(w, fresh) { // одна запись: черновик, пр�
   if (!good(p.json)) await cancel('список глав записался не полностью');
   const q = await call('POST', `/records/${w.id}/draft/actions/publish`);
   if (!q.ok) await cancel(`публикация не прошла, ответ ${q.status}`);
-  const after = await record(w.id);
-  const wrong = difference(rest(after, w.kind), keep) || (good(after) ? null : 'список глав') || ((await sums(w.id)) === filesBefore ? null : 'файлы');
+  let wrong = null;
+  for (let n = 0; n < 5; n++) {
+    if (n) await sleep(PAUSE * 3);
+    const after = await record(w.id);
+    wrong = difference(rest(after, w.kind), keep) || (good(after) ? null : 'список глав') || ((await sums(w.id)) === filesBefore ? null : 'файлы');
+    if (!wrong) break;
+  }
   if (wrong) throw new Error(`запись опубликована, но не сошлось: ${wrong}. Прежняя запись лежит в папке zenodo_kopii, покажите это Claude`);
 }
 
@@ -199,7 +208,7 @@ async function main() {
   const works = data.chapters.flatMap((c) => [c, ...(c.specification ? [c.specification] : [])]);
   if (!works.every((w) => /^10\.5281\/zenodo\.\d+$/.test(w.doi))) throw new Error('в chapters.json неверный номер DOI');
   const all = [...works.map((w) => ({ id: w.doi.split('.').pop(), name: w.ru.title, kind: 'work' })), { id: BOOK.id, name: BOOK.ru.title, kind: 'book' }];
-  console.log(`Программа, версия 5. Работ в книге: ${works.length}. Смотрю, где стоит список всех глав.\n`);
+  console.log(`Программа, версия 6. Работ в книге: ${works.length}. Смотрю, где стоит список всех глав.\n`);
   const todo = [];
   for (const w of all) {
     const fresh = blocks(data, w.kind);
@@ -226,7 +235,7 @@ async function main() {
     }
   }
   console.log(`\n${enough ? 'ОСТАНОВЛЕНО' : bad.length ? 'НЕ ВСЁ' : 'ГОТОВО'}: поставлено ${done} из ${todo.length}.${bad.length ? ' Не вышло: ' + bad.join('; ') + '.' : ''}`);
-  console.log('Ключ больше не нужен: удалите его в Zenodo, Settings → Applications.');
+  console.log(done === todo.length ? 'Ключ больше не нужен: удалите его в Zenodo, Settings → Applications.' : 'Ключ пока не удаляйте, он ещё понадобится.');
   if (bad.length) process.exitCode = 1;
 }
 let STOP = false; let WAITING = false; let FINISHED = false;
